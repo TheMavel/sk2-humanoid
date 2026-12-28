@@ -1,0 +1,245 @@
+[
+ {
+  "farbe": "white",
+  "platten": [
+   {
+    "name": "white 1",
+    "teile": [
+     "ribcage_1",
+     "upper_arm_L",
+     "upper_arm_R",
+     "elbow_part_elbow_2_L",
+     "elbow_part_elbow_2_R",
+     "hand_palm_1_L"
+    ],
+    "h": 19.4,
+    "g": 433,
+    "warn": ""
+   },
+   {
+    "name": "white 2",
+    "teile": [
+     "thigh_1_L",
+     "thigh_1_R",
+     "ribs_sternum",
+     "head_1",
+     "shoulder_fork_s2_2_L",
+     "shoulder_fork_s2_2_R",
+     "hand_thumb_a_L",
+     "hand_thumb_a_R",
+     "hip_cross_L",
+     "hip_cross_R",
+     "hand_finger1a_L",
+     "shin_4_L"
+    ],
+    "h": 28.7,
+    "g": 676,
+    "warn": "Unsupported overhangs were detected.\nModel \"head_1_1\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object."
+   },
+   {
+    "name": "white 3",
+    "teile": [
+     "pelvis",
+     "foot_L",
+     "foot_R",
+     "hip_joint_upper_L",
+     "forearm_L",
+     "hand_finger3a_L",
+     "hand_finger3a_R",
+     "ribcage_5",
+     "shin_4_R",
+     "shin_5_L",
+     "shin_5_R"
+    ],
+    "h": 14.4,
+    "g": 324,
+    "warn": ""
+   },
+   {
+    "name": "white 4",
+    "teile": [
+     "shin_1_L",
+     "head_2_L",
+     "hand_palm_2_L",
+     "hand_palm_2_R",
+     "ribcage_8",
+     "ribcage_10",
+     "ribcage_11",
+     "ribcage_6",
+     "ribcage_7"
+    ],
+    "h": 6.9,
+    "g": 146,
+    "warn": "Unsupported overhangs were detected.\nModel \"shin_1_L_1\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object."
+   },
+   {
+    "name": "white 5",
+    "teile": [
+     "shin_1_R",
+     "head_2_R",
+     "ribcage_9",
+     "ribcage_3",
+     "ribcage_4",
+     "hand_thumb_b_L",
+     "hand_thumb_b_R",
+     "hand_finger1b_L",
+     "hand_finger1b_R",
+     "hand_finger2b_L",
+     "hand_finger2b_R"
+    ],
+    "h": 7.6,
+    "g": 161,
+    "warn": "Unsupported overhangs were detected.\nModel \"shin_1_R_1\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object."
+   },
+   {
+    "name": "white 6",
+    "teile": [
+     "hip_joint_upper_R",
+     "jaw",
+     "ribcage_2",
+     "elbow_part_elbow_1_L",
+     "elbow_part_elbow_1_R",
+     "shoulder_fork_s2_1_L",
+     "shoulder_fork_s2_1_R",
+     "waist_joint",
+     "spine_cover",
+     "hand_finger3b_L"
+    ],
+    "h": 9.7,
+    "g": 225,
+    "warn": ""
+   },
+   {
+    "name": "white 7",
+    "teile": [
+     "forearm_R",
+     "hand_palm_1_R",
+     "thigh_2_L",
+     "thigh_2_R",
+     "shoulder_head_L",
+     "shoulder_head_R",
+     "thigh_3_L",
+     "thigh_3_R",
+     "hand_finger2a_L",
+     "hand_finger2a_R",
+     "elbow_part_forearm_L",
+     "elbow_part_forearm_R",
+     "shoulder_fork_upperarm_L",
+     "shoulder_fork_upperarm_R",
+     "hand_finger1a_R",
+     "shin_2_L",
+     "shin_2_R",
+     "shin_3_L",
+     "shin_3_R",
+     "hand_finger3b_R"
+    ],
+    "h": 5.6,
+    "g": 155,
+    "warn": ""
+   }
+  ],
+  "err": "Success."
+ },
+ {
+  "farbe": "blue",
+  "platten": [
+   {
+    "name": "blue 1",
+    "teile": [
+     "pulley_hip_side_h2_L",
+     "pulley_hip_side_h2_R",
+     "pulley_trunk_bend_waist",
+     "shoulder_cap_L",
+     "shoulder_cap_R",
+     "pulley_hip_front_h2_L",
+     "pulley_hip_front_h2_R",
+     "pulley_calf_shin_1_L",
+     "pulley_calf_shin_1_R",
+     "pulley_elbow_elbow_L",
+     "pulley_elbow_elbow_R",
+     "pulley_elbow_upperarm_L",
+     "pulley_elbow_upperarm_R",
+     "pulley_hip_side_h1_L",
+     "pulley_hip_side_h1_R",
+     "pulley_knee_L",
+     "pulley_knee_R",
+     "pulley_calf_thigh_1_L",
+     "pulley_calf_thigh_1_R",
+     "pulley_calf_thigh_2_L",
+     "pulley_calf_thigh_2_R",
+     "pulley_hip_front_thigh_L",
+     "pulley_hip_front_thigh_R",
+     "pulley_trunk_bend_trunk",
+     "pulley_calf_shin_2_L",
+     "pulley_calf_shin_2_R",
+     "pulley_grip_L",
+     "foot_rope_anchor_2_L"
+    ],
+    "h": 6.6,
+    "g": 163,
+    "warn": ""
+   },
+   {
+    "name": "blue 2",
+    "teile": [
+     "pulley_grip_R",
+     "shoulder_axle_caps_1_L",
+     "shoulder_axle_caps_1_R",
+     "shoulder_axle_caps_2_L",
+     "shoulder_axle_caps_2_R",
+     "grip_equalizer_1_L",
+     "grip_equalizer_1_R",
+     "head_L",
+     "head_R",
+     "hand_thumb_b_L",
+     "hand_thumb_b_R",
+     "hand_finger2b_L",
+     "hand_finger2b_R",
+     "hand_finger1b_L",
+     "hand_finger1b_R",
+     "hand_finger3b_L",
+     "hand_finger3b_R",
+     "ankle_axle_caps_1_L",
+     "ankle_axle_caps_1_R",
+     "ankle_axle_caps_2_L",
+     "ankle_axle_caps_2_R",
+     "grip_equalizer_2_L",
+     "grip_equalizer_2_R",
+     "grip_equalizer_3_L",
+     "grip_equalizer_3_R",
+     "neck_axle_caps_1",
+     "neck_axle_caps_2",
+     "foot_rope_anchor_2_R",
+     "foot_rope_anchor_3_L",
+     "foot_rope_anchor_3_R",
+     "foot_rope_anchor_1_L",
+     "foot_rope_anchor_1_R",
+     "foot_rope_anchor_4_L",
+     "foot_rope_anchor_4_R"
+    ],
+    "h": 0.8,
+    "g": 14,
+    "warn": ""
+   }
+  ],
+  "err": "Success."
+ },
+ {
+  "farbe": "black",
+  "platten": [
+   {
+    "name": "black 1",
+    "teile": [
+     "neck",
+     "head_1",
+     "head_2_L",
+     "head_2_R"
+    ],
+    "h": 1.3,
+    "g": 22,
+    "warn": ""
+   }
+  ],
+  "err": "Success."
+ }
+]

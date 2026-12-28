@@ -1,0 +1,468 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="sk2">
+  <!-- Generated from the CAD and the simulation model. Digital design, never built. Masses, inertias and motor limits are calculated or taken from data sheets. Units: m, kg, rad, N m. -->
+  <link name="pelvis">
+    <inertial>
+      <origin xyz="2.36304e-05 0.000155074 0.0787714" rpy="0 0 0" />
+      <mass value="1.5557" />
+      <inertia ixx="0.00923708" ixy="-6.53608e-06" ixz="-3.8096e-05" iyy="0.00184756" iyz="-8.09871e-06" izz="0.00912271" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/pelvis.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="waist">
+    <inertial>
+      <origin xyz="-0.0114653 0.000395586 0.0409186" rpy="0 0 0" />
+      <mass value="0.342467" />
+      <inertia ixx="0.000443899" ixy="5.79384e-06" ixz="-2.22002e-05" iyy="0.000334161" iyz="-9.87272e-06" izz="0.000304609" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/waist.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="torso">
+    <inertial>
+      <origin xyz="0.0217848 -0.00179657 0.2698" rpy="0 0 0" />
+      <mass value="7.61385" />
+      <inertia ixx="0.157318" ixy="-0.000241699" ixz="-0.00123077" iyy="0.138534" iyz="-0.00184745" izz="0.0403386" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/torso.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="hip_yaw_link_left">
+    <inertial>
+      <origin xyz="-0.0668098 -2.7764e-12 0.0578815" rpy="0 0 0" />
+      <mass value="0.530494" />
+      <inertia ixx="0.00052494" ixy="2.45153e-14" ixz="4.74267e-05" iyy="0.000667336" iyz="1.4878e-15" izz="0.000611218" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/hip_yaw_link_left.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="hip_roll_link_left">
+    <inertial>
+      <origin xyz="-0.016624 0.00635829 -8.65419e-13" rpy="0 0 0" />
+      <mass value="0.403489" />
+      <inertia ixx="0.000180122" ixy="-3.94124e-05" ixz="-9.88192e-14" iyy="0.000224285" iyz="2.00914e-14" izz="0.000312537" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/hip_roll_link_left.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="thigh_left">
+    <inertial>
+      <origin xyz="0.00470707 0.0174835 -0.182624" rpy="0 0 0" />
+      <mass value="2.15179" />
+      <inertia ixx="0.0215868" ixy="3.67026e-05" ixz="-0.000502931" iyy="0.0226779" iyz="-0.000540373" izz="0.00286811" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/thigh_left.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="shin_left">
+    <inertial>
+      <origin xyz="-0.00434215 0.000906092 -0.153284" rpy="0 0 0" />
+      <mass value="0.523794" />
+      <inertia ixx="0.0111825" ixy="-9.55702e-06" ixz="-9.65098e-05" iyy="0.0113692" iyz="-4.14332e-05" izz="0.000487821" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/shin_left.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="ankle_cross_left">
+    <inertial>
+      <origin xyz="-1.70454e-13 8.95492e-13 -1.72862e-13" rpy="0 0 0" />
+      <mass value="0.063652" />
+      <inertia ixx="1.08805e-05" ixy="-4.4951e-16" ixz="-4.03466e-16" iyy="9.40164e-06" iyz="-4.57868e-17" izz="1.85403e-05" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/ankle_cross_left.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="foot_left">
+    <inertial>
+      <origin xyz="0.0613421 0.00187476 -0.0493985" rpy="0 0 0" />
+      <mass value="0.426326" />
+      <inertia ixx="0.000339212" ixy="-2.1991e-05" ixz="0.000205111" iyy="0.00227761" iyz="-6.26391e-06" izz="0.00224418" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/foot_left.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.06 0 -0.063" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.084 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="shoulder_yoke_left">
+    <inertial>
+      <origin xyz="-9.88978e-05 -0.0409571 -8.82572e-05" rpy="0 0 0" />
+      <mass value="0.209681" />
+      <inertia ixx="0.000207068" ixy="-6.23523e-07" ixz="-6.8629e-07" iyy="0.000134644" iyz="2.34917e-07" izz="0.000288424" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/shoulder_yoke_left.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="shoulder_ball_left">
+    <inertial>
+      <origin xyz="-0.000548644 0.000284825 -0.0346198" rpy="0 0 0" />
+      <mass value="0.5129" />
+      <inertia ixx="0.000523887" ixy="2.87384e-06" ixz="-4.32669e-06" iyy="0.000529406" iyz="8.08607e-07" izz="0.000268834" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/shoulder_ball_left.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="upper_arm_left">
+    <inertial>
+      <origin xyz="-0.000484567 0.00292882 -0.144848" rpy="0 0 0" />
+      <mass value="0.586856" />
+      <inertia ixx="0.00239674" ixy="-7.26422e-06" ixz="-1.52325e-06" iyy="0.00231988" iyz="0.000115517" izz="0.000439047" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/upper_arm_left.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="forearm_left">
+    <inertial>
+      <origin xyz="-0.00281901 0.00135097 -0.149576" rpy="0 0 0" />
+      <mass value="1.16052" />
+      <inertia ixx="0.0160808" ixy="-2.44092e-05" ixz="0.000211019" iyy="0.0157342" iyz="0.000186478" izz="0.000745444" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/forearm_left.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="hip_yaw_link_right">
+    <inertial>
+      <origin xyz="-0.0668098 2.7764e-12 0.0578815" rpy="0 0 0" />
+      <mass value="0.530494" />
+      <inertia ixx="0.00052494" ixy="-2.45153e-14" ixz="4.74267e-05" iyy="0.000667336" iyz="-1.4878e-15" izz="0.000611218" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/hip_yaw_link_right.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="hip_roll_link_right">
+    <inertial>
+      <origin xyz="-0.016624 -0.00635829 -8.65419e-13" rpy="0 0 0" />
+      <mass value="0.403489" />
+      <inertia ixx="0.000180122" ixy="3.94124e-05" ixz="-9.88192e-14" iyy="0.000224285" iyz="-2.00914e-14" izz="0.000312537" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/hip_roll_link_right.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="thigh_right">
+    <inertial>
+      <origin xyz="0.00470707 -0.0174835 -0.182624" rpy="0 0 0" />
+      <mass value="2.15179" />
+      <inertia ixx="0.0215868" ixy="-3.67026e-05" ixz="-0.000502931" iyy="0.0226779" iyz="0.000540373" izz="0.00286811" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/thigh_right.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="shin_right">
+    <inertial>
+      <origin xyz="-0.00434215 -0.000906092 -0.153284" rpy="0 0 0" />
+      <mass value="0.523794" />
+      <inertia ixx="0.0111825" ixy="9.55702e-06" ixz="-9.65098e-05" iyy="0.0113692" iyz="4.14332e-05" izz="0.000487821" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/shin_right.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="ankle_cross_right">
+    <inertial>
+      <origin xyz="-1.70454e-13 -8.95492e-13 -1.72862e-13" rpy="0 0 0" />
+      <mass value="0.063652" />
+      <inertia ixx="1.08805e-05" ixy="4.4951e-16" ixz="-4.03466e-16" iyy="9.40164e-06" iyz="4.57868e-17" izz="1.85403e-05" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/ankle_cross_right.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="foot_right">
+    <inertial>
+      <origin xyz="0.0613421 -0.00187476 -0.0493985" rpy="0 0 0" />
+      <mass value="0.426326" />
+      <inertia ixx="0.000339212" ixy="2.1991e-05" ixz="0.000205111" iyy="0.00227761" iyz="6.26391e-06" izz="0.00224418" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/foot_right.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.06 0 -0.063" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.084 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="shoulder_yoke_right">
+    <inertial>
+      <origin xyz="-9.88978e-05 0.0409571 -8.82572e-05" rpy="0 0 0" />
+      <mass value="0.209681" />
+      <inertia ixx="0.000207068" ixy="6.23523e-07" ixz="-6.8629e-07" iyy="0.000134644" iyz="-2.34917e-07" izz="0.000288424" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/shoulder_yoke_right.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="shoulder_ball_right">
+    <inertial>
+      <origin xyz="-0.000548644 -0.000284825 -0.0346198" rpy="0 0 0" />
+      <mass value="0.5129" />
+      <inertia ixx="0.000523887" ixy="-2.87384e-06" ixz="-4.32669e-06" iyy="0.000529406" iyz="-8.08607e-07" izz="0.000268834" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/shoulder_ball_right.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="upper_arm_right">
+    <inertial>
+      <origin xyz="-0.000484567 -0.00292882 -0.144848" rpy="0 0 0" />
+      <mass value="0.586856" />
+      <inertia ixx="0.00239674" ixy="7.26422e-06" ixz="-1.52325e-06" iyy="0.00231988" iyz="-0.000115517" izz="0.000439047" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/upper_arm_right.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="forearm_right">
+    <inertial>
+      <origin xyz="-0.00281901 -0.00135097 -0.149576" rpy="0 0 0" />
+      <mass value="1.16052" />
+      <inertia ixx="0.0160808" ixy="2.44092e-05" ixz="0.000211019" iyy="0.0157342" iyz="-0.000186478" izz="0.000745444" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/forearm_right.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="waist_yaw" type="revolute">
+    <parent link="pelvis" />
+    <child link="waist" />
+    <origin xyz="-0.02 0 0.085" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.610865" upper="0.610865" effort="12.88" velocity="32.9867" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="waist_pitch" type="revolute">
+    <parent link="waist" />
+    <child link="torso" />
+    <origin xyz="-0.01 0 0.06" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.261799" upper="0.785398" effort="46.92" velocity="14.3117" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="hip_yaw_left" type="revolute">
+    <parent link="pelvis" />
+    <child link="hip_yaw_link_left" />
+    <origin xyz="0 0.095 0" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.523599" upper="0.383972" effort="12.88" velocity="32.9867" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="hip_roll_left" type="revolute">
+    <parent link="hip_yaw_link_left" />
+    <child link="hip_roll_link_left" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.261799" upper="0.610865" effort="39.1" velocity="17.174" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="hip_pitch_left" type="revolute">
+    <parent link="hip_roll_link_left" />
+    <child link="thigh_left" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.436332" upper="1.65806" effort="46.92" velocity="14.3117" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="knee_left" type="revolute">
+    <parent link="thigh_left" />
+    <child link="shin_left" />
+    <origin xyz="0 0 -0.416" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="2.00713" effort="46.92" velocity="14.3117" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="ankle_pitch_left" type="revolute">
+    <parent link="shin_left" />
+    <child link="ankle_cross_left" />
+    <origin xyz="0 0 -0.416" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.698132" upper="0.523599" effort="64.4" velocity="13.1947" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="ankle_roll_left" type="revolute">
+    <parent link="ankle_cross_left" />
+    <child link="foot_left" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.261799" upper="0.261799" effort="32.2" velocity="26.3894" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="shoulder_pitch_left" type="revolute">
+    <parent link="torso" />
+    <child link="shoulder_yoke_left" />
+    <origin xyz="0.03 0.185 0.34" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.698132" upper="2.35619" effort="25.76" velocity="16.4934" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="shoulder_roll_left" type="revolute">
+    <parent link="shoulder_yoke_left" />
+    <child link="shoulder_ball_left" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.5708" effort="25.76" velocity="16.4934" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="shoulder_yaw_left" type="revolute">
+    <parent link="shoulder_ball_left" />
+    <child link="upper_arm_left" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.22173" upper="1.22173" effort="12.88" velocity="32.9867" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="elbow_left" type="revolute">
+    <parent link="upper_arm_left" />
+    <child link="forearm_left" />
+    <origin xyz="0 0 -0.305" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="1.74533" effort="25.76" velocity="16.4934" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="hip_yaw_right" type="revolute">
+    <parent link="pelvis" />
+    <child link="hip_yaw_link_right" />
+    <origin xyz="0 -0.095 0" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.523599" upper="0.383972" effort="12.88" velocity="32.9867" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="hip_roll_right" type="revolute">
+    <parent link="hip_yaw_link_right" />
+    <child link="hip_roll_link_right" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="-1 0 0" />
+    <limit lower="-0.261799" upper="0.610865" effort="39.1" velocity="17.174" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="hip_pitch_right" type="revolute">
+    <parent link="hip_roll_link_right" />
+    <child link="thigh_right" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.436332" upper="1.65806" effort="46.92" velocity="14.3117" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="knee_right" type="revolute">
+    <parent link="thigh_right" />
+    <child link="shin_right" />
+    <origin xyz="0 0 -0.416" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="2.00713" effort="46.92" velocity="14.3117" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="ankle_pitch_right" type="revolute">
+    <parent link="shin_right" />
+    <child link="ankle_cross_right" />
+    <origin xyz="0 0 -0.416" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.698132" upper="0.523599" effort="64.4" velocity="13.1947" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="ankle_roll_right" type="revolute">
+    <parent link="ankle_cross_right" />
+    <child link="foot_right" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="-1 0 0" />
+    <limit lower="-0.261799" upper="0.261799" effort="32.2" velocity="26.3894" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="shoulder_pitch_right" type="revolute">
+    <parent link="torso" />
+    <child link="shoulder_yoke_right" />
+    <origin xyz="0.03 -0.185 0.34" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.698132" upper="2.35619" effort="25.76" velocity="16.4934" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="shoulder_roll_right" type="revolute">
+    <parent link="shoulder_yoke_right" />
+    <child link="shoulder_ball_right" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="-1 0 0" />
+    <limit lower="0" upper="1.5708" effort="25.76" velocity="16.4934" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="shoulder_yaw_right" type="revolute">
+    <parent link="shoulder_ball_right" />
+    <child link="upper_arm_right" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-1.22173" upper="1.22173" effort="12.88" velocity="32.9867" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="elbow_right" type="revolute">
+    <parent link="upper_arm_right" />
+    <child link="forearm_right" />
+    <origin xyz="0 0 -0.305" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="1.74533" effort="25.76" velocity="16.4934" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+</robot>

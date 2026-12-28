@@ -1,0 +1,23 @@
+name: Something is wrong
+description: Parts that do not fit, wrong numbers, broken files
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: robot
+    attributes:
+      label: Where?
+      options: [SK-2 Mini, SK-2, Mini skull, Simulation or URDF, Source code, Documentation or 3D viewer]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: File name, what you expected and what you see. A picture helps.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Do you have an idea how to fix it?

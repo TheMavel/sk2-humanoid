@@ -1,0 +1,5 @@
+{"samples": 48, "shots": [
+ {"name": "MINI_ganz", "pose": "stand", "res": [1200, 1500], "an": ["becken", 1, [0, 0, -20]], "dir": [1, 0.55, 0.12], "dist": 2.75, "lens": 85, "light": 1.1},
+ {"name": "MINI_bein", "pose": "hocke", "res": [1900, 900], "an": ["oberschenkel", 1, [0, -20, -190]], "dir": [0.45, 1, 0.12], "dist": 1.75, "lens": 80, "light": 1.0},
+ {"name": "MINI_brust", "pose": "stand", "res": [1200, 1200], "an": ["rumpf", 1, [10, 30, 110]], "dir": [1, 0.8, 0.3], "dist": 0.95, "lens": 75, "light": 1.0},
+ {"name": "MINI_ruecken", "pose": "stand", "res": [1200, 1200], "an": ["rumpf", 1, [-20, 0, 80]], "dir": [-1, 0.5, 0.22], "dist": 1.0, "lens": 75, "light": 1.1}]}

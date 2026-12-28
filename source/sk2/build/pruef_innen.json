@@ -1,0 +1,17 @@
+{
+ "oberschenkel servo2 Bein bei [18.0, 2.0, -84.0] Groesse [63.0, 1.0, 63.0]": 1.74,
+ "oberschenkel servo2 Bein bei [-24.0, 2.0, -152.0] Groesse [63.0, 1.0, 63.0]": 1.78,
+ "oberschenkel servo2 Bein bei [34.0, 45.0, -200.0] Groesse [46.0, 0.0, 46.0]": 0.26,
+ "oberschenkel servo2 Bein bei [-11.0, 45.0, -239.0] Groesse [46.0, 0.0, 46.0]": 0.25,
+ "fuss blau Fuss bei [-38.0, -19.0, -5.0] Groesse [10.0, 10.0, 9.0]": 0.58,
+ "fuss blau Fuss bei [-38.0, 19.0, -5.0] Groesse [10.0, 10.0, 9.0]": 0.59,
+ "fuss blau Fuss bei [38.0, -19.0, -5.0] Groesse [10.0, 10.0, 9.0]": 0.64,
+ "fuss blau Fuss bei [38.0, 19.0, -5.0] Groesse [10.0, 10.0, 9.0]": 0.67,
+ "oberarm servo2 Arm bei [0.0, 24.0, -117.0] Groesse [46.0, 0.0, 46.0]": 0.31,
+ "rumpf servo2 Rumpf bei [0.0, -6.0, 86.0] Groesse [63.0, 1.0, 60.0]": 1.74,
+ "rumpf servo2 Schulter bei [34.0, 98.0, 277.0] Groesse [46.0, 1.0, 46.0]": 0.35,
+ "rumpf servo2 Schulter bei [20.0, 73.0, 340.0] Groesse [1.0, 46.0, 46.0]": 0.36,
+ "taille blau Rumpf bei [-10.0, 9.0, 20.0] Groesse [18.0, 2.0, 14.0]": 0.21,
+ "becken servo Rumpf bei [-20.0, 0.0, 75.0] Groesse [56.0, 56.0, 1.0]": 0.41,
+ "h2 blau Huefte bei [-13.0, -9.0, 0.0] Groesse [51.0, 9.0, 37.0]": 6.43
+}

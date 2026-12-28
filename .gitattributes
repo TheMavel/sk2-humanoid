@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.stl binary
+*.3mf binary
+*.npz binary
+*.bin binary
+*.jpg binary
+*.gif binary
+source/** linguist-vendored=false
+docs/data/** linguist-generated=true

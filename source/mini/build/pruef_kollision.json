@@ -1,0 +1,238 @@
+{
+ "huefte_vor": {
+  "frei": [
+   -25.0,
+   95.0
+  ],
+  "treffer": []
+ },
+ "huefte_seit": {
+  "frei": [
+   -15.0,
+   35.0
+  ],
+  "treffer": []
+ },
+ "huefte_dreh": {
+  "frei": [
+   -30.0,
+   22.0
+  ],
+  "treffer": []
+ },
+ "knie": {
+  "frei": [
+   0.0,
+   110.0
+  ],
+  "treffer": []
+ },
+ "fuss_nick": {
+  "frei": [
+   -40.0,
+   30.0
+  ],
+  "treffer": []
+ },
+ "fuss_seit": {
+  "frei": [
+   -15.0,
+   15.0
+  ],
+  "treffer": []
+ },
+ "schulter_vor": {
+  "frei": [
+   -40.0,
+   135.0
+  ],
+  "treffer": []
+ },
+ "schulter_seit": {
+  "frei": [
+   0.0,
+   90.0
+  ],
+  "treffer": []
+ },
+ "schulter_dreh": {
+  "frei": [
+   -70.0,
+   70.0
+  ],
+  "treffer": []
+ },
+ "ellbogen": {
+  "frei": [
+   0.0,
+   100.0
+  ],
+  "treffer": []
+ },
+ "unterarm_dreh": {
+  "frei": [
+   -170.0,
+   5.0
+  ],
+  "treffer": []
+ },
+ "hand_nick": {
+  "frei": [
+   -60.0,
+   70.0
+  ],
+  "treffer": []
+ },
+ "rumpf_nick": {
+  "frei": [
+   -15.0,
+   45.0
+  ],
+  "treffer": []
+ },
+ "rumpf_dreh": {
+  "frei": [
+   -35.0,
+   35.0
+  ],
+  "treffer": []
+ },
+ "neutral": {
+  "beckenL-tailleL": 0.00018277888986633516,
+  "beckenL-rumpfL": 0.0,
+  "beckenL-halsL": 0.0,
+  "beckenL-kopfL": 0.0,
+  "beckenL-h1L": 0.0,
+  "beckenL-h2L": 0.0,
+  "beckenL-oberschenkelL": 0.0,
+  "beckenL-unterschenkelL": 0.0,
+  "beckenL-kreuzL": 0.0,
+  "beckenL-fussL": 0.0,
+  "beckenL-s1L": 0.0,
+  "beckenL-s2L": 0.0,
+  "beckenL-oberarmL": 0.0,
+  "beckenL-elleL": 0.0,
+  "beckenL-unterarmL": 0.0,
+  "beckenL-handL": 0.0,
+  "tailleL-rumpfL": 0.0,
+  "tailleL-halsL": 0.0,
+  "tailleL-kopfL": 0.0,
+  "tailleL-h1L": 0.0,
+  "tailleL-h2L": 0.0,
+  "tailleL-oberschenkelL": 0.0,
+  "tailleL-unterschenkelL": 0.0,
+  "tailleL-kreuzL": 0.0,
+  "tailleL-fussL": 0.0,
+  "tailleL-s1L": 0.0,
+  "tailleL-s2L": 0.0,
+  "tailleL-oberarmL": 0.0,
+  "tailleL-elleL": 0.0,
+  "tailleL-unterarmL": 0.0,
+  "tailleL-handL": 0.0,
+  "rumpfL-halsL": 0.15185472352259524,
+  "rumpfL-kopfL": 0.0,
+  "rumpfL-h1L": 0.0,
+  "rumpfL-h2L": 0.0,
+  "rumpfL-oberschenkelL": 0.0,
+  "rumpfL-unterschenkelL": 0.0,
+  "rumpfL-kreuzL": 0.0,
+  "rumpfL-fussL": 0.0,
+  "rumpfL-s1L": 0.06306192158447899,
+  "rumpfL-s2L": 0.0,
+  "rumpfL-oberarmL": 0.0,
+  "rumpfL-elleL": 0.0,
+  "rumpfL-unterarmL": 0.0,
+  "rumpfL-handL": 0.0,
+  "halsL-kopfL": 0.0,
+  "halsL-h1L": 0.0,
+  "halsL-h2L": 0.0,
+  "halsL-oberschenkelL": 0.0,
+  "halsL-unterschenkelL": 0.0,
+  "halsL-kreuzL": 0.0,
+  "halsL-fussL": 0.0,
+  "halsL-s1L": 0.0,
+  "halsL-s2L": 0.0,
+  "halsL-oberarmL": 0.0,
+  "halsL-elleL": 0.0,
+  "halsL-unterarmL": 0.0,
+  "halsL-handL": 0.0,
+  "kopfL-h1L": 0.0,
+  "kopfL-h2L": 0.0,
+  "kopfL-oberschenkelL": 0.0,
+  "kopfL-unterschenkelL": 0.0,
+  "kopfL-kreuzL": 0.0,
+  "kopfL-fussL": 0.0,
+  "kopfL-s1L": 0.0,
+  "kopfL-s2L": 0.0,
+  "kopfL-oberarmL": 0.0,
+  "kopfL-elleL": 0.0,
+  "kopfL-unterarmL": 0.0,
+  "kopfL-handL": 0.0,
+  "h1L-h2L": 0.0,
+  "h1L-oberschenkelL": 0.0,
+  "h1L-unterschenkelL": 0.0,
+  "h1L-kreuzL": 0.0,
+  "h1L-fussL": 0.0,
+  "h1L-s1L": 0.0,
+  "h1L-s2L": 0.0,
+  "h1L-oberarmL": 0.0,
+  "h1L-elleL": 0.0,
+  "h1L-unterarmL": 0.0,
+  "h1L-handL": 0.0,
+  "h2L-oberschenkelL": 0.0,
+  "h2L-unterschenkelL": 0.0,
+  "h2L-kreuzL": 0.0,
+  "h2L-fussL": 0.0,
+  "h2L-s1L": 0.0,
+  "h2L-s2L": 0.0,
+  "h2L-oberarmL": 0.0,
+  "h2L-elleL": 0.0,
+  "h2L-unterarmL": 0.0,
+  "h2L-handL": 0.0,
+  "oberschenkelL-unterschenkelL": 0.0,
+  "oberschenkelL-kreuzL": 0.0,
+  "oberschenkelL-fussL": 0.0,
+  "oberschenkelL-s1L": 0.0,
+  "oberschenkelL-s2L": 0.0,
+  "oberschenkelL-oberarmL": 0.0,
+  "oberschenkelL-elleL": 0.0,
+  "oberschenkelL-unterarmL": 0.0,
+  "oberschenkelL-handL": 0.0,
+  "unterschenkelL-kreuzL": 0.0,
+  "unterschenkelL-fussL": 0.0,
+  "unterschenkelL-s1L": 0.0,
+  "unterschenkelL-s2L": 0.0,
+  "unterschenkelL-oberarmL": 0.0,
+  "unterschenkelL-elleL": 0.0,
+  "unterschenkelL-unterarmL": 0.0,
+  "unterschenkelL-handL": 0.0,
+  "kreuzL-fussL": 0.0,
+  "kreuzL-s1L": 0.0,
+  "kreuzL-s2L": 0.0,
+  "kreuzL-oberarmL": 0.0,
+  "kreuzL-elleL": 0.0,
+  "kreuzL-unterarmL": 0.0,
+  "kreuzL-handL": 0.0,
+  "fussL-s1L": 0.0,
+  "fussL-s2L": 0.0,
+  "fussL-oberarmL": 0.0,
+  "fussL-elleL": 0.0,
+  "fussL-unterarmL": 0.0,
+  "fussL-handL": 0.0,
+  "s1L-s2L": 0.0,
+  "s1L-oberarmL": 0.0,
+  "s1L-elleL": 0.0,
+  "s1L-unterarmL": 0.0,
+  "s1L-handL": 0.0,
+  "s2L-oberarmL": 0.0,
+  "s2L-elleL": 0.0,
+  "s2L-unterarmL": 0.0,
+  "s2L-handL": 0.0,
+  "oberarmL-elleL": 0.0,
+  "oberarmL-unterarmL": 0.0,
+  "oberarmL-handL": 0.0,
+  "elleL-unterarmL": 0.0,
+  "elleL-handL": 0.0,
+  "unterarmL-handL": 0.0
+ }
+}

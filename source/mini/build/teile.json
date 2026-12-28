@@ -1,0 +1,1860 @@
+{
+"teile": {
+"Becken": {
+"n": "Becken",
+"r": "Becken und Hüfte",
+"z": "Trägt den Oberkörper und gibt sein Gewicht an beide Beine weiter. Die drei Motoren stecken von oben und unten darin.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 77,
+"eur": 2.2
+},
+"Motor Rumpf drehen": {
+"n": "Motor Rumpf drehen",
+"r": "Becken und Hüfte",
+"z": "Dreht den Oberkörper nach links und rechts. Sitzt genau auf der Drehachse, deshalb ohne Seil.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+-70
+]
+},
+"h": "Kaufteil, RobStride EduLite 05",
+"g": 242,
+"eur": 84,
+"stk": 1
+},
+"Knotenplatine Becken": {
+"n": "Verteiler im Becken",
+"r": "Becken und Hüfte",
+"z": "Teilt Strom und Daten auf die fünf Motoren der Hüfte und die beiden Beine auf. Jeder Abgang hat eine eigene Sicherung. Hier sitzt auch der Lagesensor.",
+"paar": false,
+"weg": {
+"*": [
+90,
+0,
+0
+]
+},
+"h": "Eigene Platine",
+"eur": 25,
+"g": 30
+},
+"Taillengelenk": {
+"n": "Taillengelenk",
+"r": "Becken und Hüfte",
+"z": "Verbindet Becken und Brustkorb. Unten dreht es, oben beugt es.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 39,
+"eur": 1.1
+},
+"Seilscheibe Rumpf beugen": {
+"n": "Seilscheiben Rumpf beugen",
+"r": "Becken und Hüfte",
+"z": "Kleine Scheibe am Motor, große am Gelenk. Das macht aus der Motorkraft das Zweieinhalbfache.",
+"paar": false,
+"weg": {
+"*": [
+0,
+60,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 16,
+"eur": 0.5
+},
+"Seiltrommel Rumpf beugen": {
+"n": "Anschlussring Rumpf beugen",
+"r": "Becken und Hüfte",
+"z": "Schraubt die Seilscheibe an den Motor.",
+"paar": false,
+"weg": {
+"*": [
+0,
+45,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 11
+},
+"Achsen und Kappen Taille": {
+"n": "Achse der Taille",
+"r": "Becken und Hüfte",
+"z": "Stahlwelle, 10 mm. Um sie beugt sich der Oberkörper vor.",
+"paar": false,
+"weg": {
+"*": [
+0,
+100,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 26
+},
+"Brustkorb": {
+"n": "Brustkorb",
+"r": "Brustkorb",
+"z": "Der größte Knochen. Trägt Akku, Rechner und Schultern und leitet alles in die Taille.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 228,
+"eur": 6.5
+},
+"Motor Rumpf beugen": {
+"n": "Motor Rumpf beugen",
+"r": "Brustkorb",
+"z": "Richtet den Oberkörper auf und hält ihn beim Vorbeugen.",
+"paar": false,
+"weg": {
+"*": [
+0,
+-90,
+0
+]
+},
+"h": "Kaufteil, RobStride EduLite 05",
+"g": 242,
+"eur": 84,
+"stk": 1
+},
+"Akku": {
+"n": "Akku",
+"r": "Brustkorb",
+"z": "12 Zellen der Größe 18650 in Reihe: 43,2 V und 130 Wh. Bleibt fest eingebaut, geladen wird über die Buchse am Rücken. Für eine Reparatur nimmt man die Rippen ab und zieht ihn nach vorn heraus.",
+"paar": false,
+"weg": {
+"*": [
+150,
+0,
+0
+]
+},
+"h": "Kaufteil, Zellen und Schutzschaltung",
+"eur": 90
+},
+"Rechner": {
+"n": "Rechner",
+"r": "Brustkorb",
+"z": "Raspberry Pi 5 mit CAN-Adapter. Rechnet das Gleichgewicht und schickt die Befehle an alle Motoren.",
+"paar": false,
+"weg": {
+"*": [
+-60,
+0,
+0
+]
+},
+"h": "Kaufteil, Raspberry Pi 5 und CAN-Adapter",
+"eur": 266,
+"g": 110
+},
+"Stromverteiler": {
+"n": "Stromverteiler",
+"r": "Brustkorb",
+"z": "Hauptsicherung, sanftes Einschalten, Not-Abschaltung und Bremswiderstand.",
+"paar": false,
+"weg": {
+"*": [
+120,
+-40,
+-20
+]
+},
+"h": "Eigener Aufbau",
+"eur": 35,
+"g": 80
+},
+"Wandler 12 V": {
+"n": "Spannungswandler",
+"r": "Brustkorb",
+"z": "Macht aus 43 V die 12 V für die kleinen Servos und 5 V für den Rechner.",
+"paar": false,
+"weg": {
+"*": [
+120,
+40,
+-20
+]
+},
+"h": "Kaufteil, Wandlermodule",
+"eur": 20,
+"g": 70
+},
+"Ladebuchse": {
+"n": "Ladebuchse",
+"r": "Brustkorb",
+"z": "Hier kommt das Ladegerät dran. Sitzt unten am Rücken, der Akku bleibt drin.",
+"paar": false,
+"weg": {
+"*": [
+-70,
+0,
+-10
+]
+},
+"h": "Kaufteil, XT60-Einbaubuchse",
+"eur": 4,
+"g": 15
+},
+"Not-Aus": {
+"n": "Not-Aus",
+"r": "Brustkorb",
+"z": "Ein Schlag darauf trennt alle Motoren vom Akku. Der Rechner läuft weiter.",
+"paar": false,
+"weg": {
+"*": [
+-100,
+0,
+30
+]
+},
+"h": "Kaufteil, Pilztaster",
+"eur": 8,
+"g": 20
+},
+"Gummifeder Rücken": {
+"n": "Rückenfeder",
+"r": "Brustkorb",
+"z": "Gummibänder, die beim Aufrichten helfen.",
+"paar": false,
+"weg": {
+"*": [
+-70,
+0,
+0
+]
+},
+"h": "Kaufteil, Gummiband",
+"eur": 5
+},
+"Rückgrat": {
+"n": "Rückgrat",
+"r": "Brustkorb",
+"z": "Vier Wirbel als abnehmbarer Deckel mit vier Schrauben. Der Rechner ist innen angeschraubt und kommt mit heraus.",
+"paar": false,
+"weg": {
+"*": [
+-100,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 16,
+"eur": 0.5
+},
+"Rippen und Brustbein": {
+"n": "Rippen und Brustbein",
+"r": "Brustkorb",
+"z": "Schützen den Akku. Sechs Schrauben, dann lässt sich die ganze Vorderseite abnehmen.",
+"paar": false,
+"weg": {
+"*": [
+210,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 29,
+"eur": 0.8
+},
+"Servo Schulter vor": {
+"n": "Servo Schulter vor",
+"r": "Schulter",
+"z": "Hebt den Arm nach vorn und hinten. Sitzt in der Brust.",
+"paar": true,
+"weg": {
+"*": [
+0,
+-35,
+0
+]
+},
+"h": "Kaufteil, Feetech ST3215",
+"g": 55,
+"eur": 28,
+"stk": 1
+},
+"Kugellager Schulter": {
+"n": "Lager Schulter",
+"r": "Schulter",
+"z": "Trägt das Armgewicht, damit der Servo nur dreht.",
+"paar": true,
+"weg": {
+"*": [
+0,
+14,
+0
+]
+},
+"h": "Kaufteil, Kugellager 6805",
+"eur": 4,
+"g": 30
+},
+"Schulterkopf": {
+"n": "Schulterkopf",
+"r": "Schulter",
+"z": "Umschließt den zweiten Servo und steckt mit seinem Zapfen im Lager.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 28,
+"eur": 0.8
+},
+"Schulterkappe": {
+"n": "Schulterkappe",
+"r": "Schulter",
+"z": "Schützt Servo und Kabel wie der Deltamuskel. Nur aufgeklipst.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+55
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 7,
+"eur": 0.2
+},
+"Servo Schulter seitlich": {
+"n": "Servo Schulter seitlich",
+"r": "Schulter",
+"z": "Hebt den Arm zur Seite.",
+"paar": true,
+"weg": {
+"*": [
+70,
+0,
+0
+]
+},
+"h": "Kaufteil, Feetech ST3215",
+"g": 55,
+"eur": 28,
+"stk": 1
+},
+"Schultergabel": {
+"n": "Schultergabel",
+"r": "Schulter",
+"z": "Greift um den Schulterkopf. Darunter hängt der Käfig für den Servo, der den Arm dreht.",
+"paar": true,
+"weg": {
+"s2": [
+0,
+0,
+0
+],
+"oberarm": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 38,
+"eur": 1.1
+},
+"Achsen und Kappen Schulter": {
+"n": "Kappen der Schulter",
+"r": "Schulter",
+"z": "Decken die Schrauben an der Gabel ab.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 1,
+"eur": 0.0
+},
+"Servo Oberarm drehen": {
+"n": "Servo Oberarm drehen",
+"r": "Schulter",
+"z": "Dreht den Arm um seine Längsachse.",
+"paar": true,
+"weg": {
+"*": [
+-60,
+0,
+0
+]
+},
+"h": "Kaufteil, Feetech ST3215",
+"g": 55,
+"eur": 28,
+"stk": 1
+},
+"Kugellager Oberarm drehen": {
+"n": "Lager Oberarm",
+"r": "Schulter",
+"z": "Gleiches Lager wie in der Schulter.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+-14
+]
+},
+"h": "Kaufteil, Kugellager 6805",
+"eur": 4,
+"g": 30
+},
+"Oberarm": {
+"n": "Oberarm",
+"r": "Arm",
+"z": "Hält den Servo für den Ellbogen.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 38,
+"eur": 1.1
+},
+"Servo Ellbogen": {
+"n": "Servo Ellbogen",
+"r": "Arm",
+"z": "Beugt und streckt den Arm. Sein Seil läuft außen zum Ellbogen.",
+"paar": true,
+"weg": {
+"*": [
+0,
+-55,
+0
+]
+},
+"h": "Kaufteil, Feetech ST3215",
+"g": 55,
+"eur": 28,
+"stk": 1
+},
+"Seilscheibe Ellbogen": {
+"n": "Seilscheiben Ellbogen",
+"r": "Arm",
+"z": "Zwei gleich große Scheiben mit einem Ringseil.",
+"paar": true,
+"weg": {
+"*": [
+0,
+40,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 9,
+"eur": 0.3
+},
+"Ellbogenteil": {
+"n": "Ellbogenteil",
+"r": "Arm",
+"z": "Käfig für den Servo, der die Hand umdreht.",
+"paar": true,
+"weg": {
+"elle": [
+0,
+0,
+0
+],
+"unterarm": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 43,
+"eur": 1.2
+},
+"Achsen und Kappen Ellbogen": {
+"n": "Achse des Ellbogens",
+"r": "Arm",
+"z": "Stahlstift, 6 mm.",
+"paar": true,
+"weg": {
+"*": [
+0,
+-55,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 6
+},
+"Servo Unterarm drehen": {
+"n": "Servo Unterarm drehen",
+"r": "Arm",
+"z": "Dreht die Hand um.",
+"paar": true,
+"weg": {
+"*": [
+-60,
+0,
+0
+]
+},
+"h": "Kaufteil, Feetech ST3215",
+"g": 55,
+"eur": 28,
+"stk": 1
+},
+"Kugellager Unterarm drehen": {
+"n": "Lager Unterarm",
+"r": "Arm",
+"z": "Gleiches Lager wie in der Schulter.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+-14
+]
+},
+"h": "Kaufteil, Kugellager 6805",
+"eur": 4,
+"g": 30
+},
+"Unterarm": {
+"n": "Unterarm",
+"r": "Arm",
+"z": "Hält den Servo für die Hand.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 23,
+"eur": 0.6
+},
+"Servo Greifen": {
+"n": "Servo Greifen",
+"r": "Arm",
+"z": "Schließt alle Finger mit einem Seil. Geöffnet wird mit Gummi.",
+"paar": true,
+"weg": {
+"*": [
+-55,
+0,
+0
+]
+},
+"h": "Kaufteil, Feetech ST3215",
+"g": 55,
+"eur": 28,
+"stk": 1
+},
+"Seilscheibe Greifen": {
+"n": "Seilspule Greifen",
+"r": "Arm",
+"z": "Wickelt das Seil der Hand auf.",
+"paar": true,
+"weg": {
+"*": [
+45,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 2,
+"eur": 0.1
+},
+"Hand": {
+"n": "Greifhand",
+"r": "Hand",
+"z": "Drei Finger und ein Daumen. Öffnet und schließt nur als Ganzes.",
+"paar": true,
+"weg": {
+"hand": [
+0,
+0,
+0
+],
+"f1a": [
+0,
+0,
+-14
+],
+"f1b": [
+0,
+0,
+-28
+],
+"f2a": [
+0,
+0,
+-14
+],
+"f2b": [
+0,
+0,
+-28
+],
+"f3a": [
+0,
+0,
+-14
+],
+"f3b": [
+0,
+0,
+-28
+],
+"da": [
+0,
+0,
+-12
+],
+"db": [
+0,
+0,
+-24
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 54,
+"eur": 1.6
+},
+"Achsen und Kappen Hand": {
+"n": "Achsen der Finger",
+"r": "Hand",
+"z": "Kurze Stahlstifte, 2 mm.",
+"paar": true,
+"weg": {
+"hand": [
+16,
+0,
+0
+],
+"f1a": [
+16,
+0,
+-14
+],
+"f1b": [
+16,
+0,
+-28
+],
+"f2a": [
+16,
+0,
+-14
+],
+"f2b": [
+16,
+0,
+-28
+],
+"f3a": [
+16,
+0,
+-14
+],
+"f3b": [
+16,
+0,
+-28
+],
+"da": [
+16,
+0,
+-12
+],
+"db": [
+16,
+0,
+-24
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 2
+},
+"Kraftwippe": {
+"n": "Kraftwippe",
+"r": "Hand",
+"z": "Drei kleine Wippen verteilen den Zug. Stößt ein Finger an, greifen die anderen weiter.",
+"paar": true,
+"weg": {
+"*": [
+30,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 1,
+"eur": 0.0
+},
+"Servo Kopf drehen": {
+"n": "Servo Kopf drehen",
+"r": "Kopf und Hals",
+"z": "Dreht den Kopf.",
+"paar": false,
+"weg": {
+"*": [
+0,
+-40,
+30
+]
+},
+"h": "Kaufteil, Feetech ST3215",
+"g": 55,
+"eur": 28,
+"stk": 1
+},
+"Hals": {
+"n": "Hals",
+"r": "Kopf und Hals",
+"z": "Bügel zwischen den beiden Servos für den Kopf.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 12,
+"eur": 0.4
+},
+"Achsen und Kappen Hals": {
+"n": "Kappen am Hals",
+"r": "Kopf und Hals",
+"z": "Decken die Schrauben ab.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 1,
+"eur": 0.0
+},
+"Kopf": {
+"n": "Kopf",
+"r": "Kopf und Hals",
+"z": "Dünne Schale. Der Rechner sitzt in der Brust, damit der Kopf leicht bleibt.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 67,
+"eur": 1.9
+},
+"Kiefer": {
+"n": "Kiefer",
+"r": "Kopf und Hals",
+"z": "Sitzt mit zwei Stiften fest am Schädel, bewegt sich beim Kleinen nicht.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+-25
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 11,
+"eur": 0.3
+},
+"Kamera": {
+"n": "Augen",
+"r": "Kopf und Hals",
+"z": "In einem Auge sitzt die Kamera, das andere ist nur Zierde. Die Platine dahinter sitzt auf einem Winkel im Schädel.",
+"paar": true,
+"weg": {
+"*": [
+25,
+0,
+0
+]
+},
+"h": "Kaufteil, Kamera",
+"eur": 30,
+"g": 12
+},
+"Servo Kopf nicken": {
+"n": "Servo Kopf nicken",
+"r": "Kopf und Hals",
+"z": "Lässt den Kopf nicken. Sitzt im Schädel.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+-50
+]
+},
+"h": "Kaufteil, Feetech ST3215",
+"g": 55,
+"eur": 28,
+"stk": 1
+},
+"Motor Huefte drehen": {
+"n": "Motor Hüfte drehen",
+"r": "Becken und Hüfte",
+"z": "Dreht das Bein um seine Längsachse. Sitzt direkt auf der Achse.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+75
+]
+},
+"h": "Kaufteil, RobStride EduLite 05",
+"g": 242,
+"eur": 84,
+"stk": 1
+},
+"Hüftgelenk oben": {
+"n": "Hüftgelenk, oberes Teil",
+"r": "Becken und Hüfte",
+"z": "Hängt drehbar unter dem Becken und trägt den Motor für die Seitbewegung.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 44,
+"eur": 1.2
+},
+"Motor Huefte seitlich": {
+"n": "Motor Hüfte seitlich",
+"r": "Becken und Hüfte",
+"z": "Hält das Becken gerade, wenn nur ein Fuß steht.",
+"paar": true,
+"weg": {
+"*": [
+-70,
+0,
+0
+]
+},
+"h": "Kaufteil, RobStride EduLite 05",
+"g": 242,
+"eur": 84,
+"stk": 1
+},
+"Seilscheibe Huefte seitlich": {
+"n": "Seilscheiben Hüfte seitlich",
+"r": "Becken und Hüfte",
+"z": "Verdoppeln die Kraft des Motors.",
+"paar": true,
+"weg": {
+"h1": [
+25,
+0,
+0
+],
+"h2": [
+-35,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 19,
+"eur": 0.6
+},
+"Seiltrommel Huefte seitlich": {
+"n": "Anschlussring Hüfte seitlich",
+"r": "Becken und Hüfte",
+"z": "Schraubt die Seilscheibe an den Motor.",
+"paar": true,
+"weg": {
+"*": [
+12,
+0,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 11
+},
+"Hüftkreuz": {
+"n": "Hüftkreuz",
+"r": "Becken und Hüfte",
+"z": "Block mit zwei gekreuzten Wellen. Eine einzige Schraube von vorn hält beide.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 19,
+"eur": 0.5
+},
+"Achsen und Kappen Hüfte": {
+"n": "Wellen der Hüfte",
+"r": "Becken und Hüfte",
+"z": "Eine Welle 12 mm, eine 10 mm. Um sie schwingt das Bein zur Seite und nach vorn.",
+"paar": true,
+"weg": {
+"*": [
+45,
+0,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 37
+},
+"Seilscheibe Huefte vor": {
+"n": "Seilscheiben Hüfte vor",
+"r": "Becken und Hüfte",
+"z": "Der Motor im Oberschenkel zieht sich an der großen Scheibe entlang und hebt so das Bein.",
+"paar": true,
+"weg": {
+"*": [
+0,
+-45,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 14,
+"eur": 0.4
+},
+"Oberschenkel": {
+"n": "Oberschenkel",
+"r": "Bein",
+"z": "Trägt vier Motoren. Je weiter oben sie sitzen, desto leichter schwingt das Bein.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 161,
+"eur": 4.6
+},
+"Motor Huefte vor": {
+"n": "Motor Hüfte vor",
+"r": "Bein",
+"z": "Schwingt das Bein nach vorn und trägt beim Gehen am meisten.",
+"paar": true,
+"weg": {
+"*": [
+0,
+75,
+0
+]
+},
+"h": "Kaufteil, RobStride EduLite 05",
+"g": 242,
+"eur": 84,
+"stk": 1
+},
+"Seiltrommel Huefte vor": {
+"n": "Anschlussring Hüfte vor",
+"r": "Bein",
+"z": "Schraubt die Seilscheibe an den Motor.",
+"paar": true,
+"weg": {
+"*": [
+0,
+-30,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 11
+},
+"Motor Knie": {
+"n": "Motor Knie",
+"r": "Bein",
+"z": "Beugt und streckt das Knie.",
+"paar": true,
+"weg": {
+"*": [
+0,
+75,
+0
+]
+},
+"h": "Kaufteil, RobStride EduLite 05",
+"g": 242,
+"eur": 84,
+"stk": 1
+},
+"Seiltrommel Knie": {
+"n": "Anschlussring Knie",
+"r": "Bein",
+"z": "Schraubt die Seilscheibe an den Motor.",
+"paar": true,
+"weg": {
+"*": [
+0,
+-30,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 11
+},
+"Seilscheibe Knie": {
+"n": "Seilscheibe Knie",
+"r": "Bein",
+"z": "Treibt das Ringseil, das um den Schienbeinkopf läuft.",
+"paar": true,
+"weg": {
+"*": [
+0,
+-45,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 5,
+"eur": 0.1
+},
+"Motor Wade 1": {
+"n": "Motor Wade 1",
+"r": "Bein",
+"z": "Zieht eines der zwei gekreuzten Seile zum Fuß.",
+"paar": true,
+"weg": {
+"*": [
+0,
+-80,
+0
+]
+},
+"h": "Kaufteil, RobStride EduLite 05",
+"g": 242,
+"eur": 84,
+"stk": 1
+},
+"Motor Wade 2": {
+"n": "Motor Wade 2",
+"r": "Bein",
+"z": "Zieht das andere der zwei gekreuzten Seile zum Fuß.",
+"paar": true,
+"weg": {
+"*": [
+0,
+-80,
+0
+]
+},
+"h": "Kaufteil, RobStride EduLite 05",
+"g": 242,
+"eur": 84,
+"stk": 1
+},
+"Seiltrommel Wade 1": {
+"n": "Anschlussring Wade 1",
+"r": "Bein",
+"z": "Schraubt die Seilscheibe an den Motor.",
+"paar": true,
+"weg": {
+"*": [
+0,
+30,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 16
+},
+"Seiltrommel Wade 2": {
+"n": "Anschlussring Wade 2",
+"r": "Bein",
+"z": "Schraubt die Seilscheibe an den Motor.",
+"paar": true,
+"weg": {
+"*": [
+0,
+30,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 11
+},
+"Seilscheibe Wade": {
+"n": "Seilscheiben Wade",
+"r": "Bein",
+"z": "Am Knie werden die Wadenseile einmal umgelenkt, damit das Kniebeugen den Fuß nicht mitzieht.",
+"paar": true,
+"weg": {
+"*": [
+0,
+50,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 16,
+"eur": 0.4
+},
+"Knotenplatine Bein": {
+"n": "Verteiler im Bein",
+"r": "Bein",
+"z": "Jeder Motor hat nur einen Stecker. Hier teilt sich das Beinkabel auf die vier Motoren auf.",
+"paar": true,
+"weg": {
+"*": [
+55,
+0,
+0
+]
+},
+"h": "Eigene Platine",
+"eur": 8,
+"g": 12
+},
+"Achsen und Kappen Knie": {
+"n": "Achse des Knies",
+"r": "Bein",
+"z": "Stahlwelle, 10 mm, durch Oberschenkel und Schienbein.",
+"paar": true,
+"weg": {
+"*": [
+0,
+95,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 29
+},
+"Unterschenkel": {
+"n": "Unterschenkel",
+"r": "Bein",
+"z": "Ganz ohne Motor. Vier Seile laufen außen zum Fuß.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 131,
+"eur": 3.7
+},
+"Achsen und Kappen Knöchel": {
+"n": "Kappen am Knöchel",
+"r": "Bein",
+"z": "Halten die Welle im Unterschenkel.",
+"paar": true,
+"weg": {
+"*": [
+0,
+40,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 1,
+"eur": 0.0
+},
+"Kreuzgelenk Knöchel": {
+"n": "Kreuzgelenk am Knöchel",
+"r": "Fuß",
+"z": "Zwei gekreuzte Stahlstifte, 6 mm. Der Fuß kann nicken und kippen.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Stahlteil, zugekauft oder gedreht",
+"g": 12
+},
+"Fuß": {
+"n": "Fuß",
+"r": "Fuß",
+"z": "Gewachsener Knochen von der Ferse bis zum Ballen, mit zwei Drucksensoren.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 59,
+"eur": 1.7
+},
+"Seilanker Fuß": {
+"n": "Seilanker",
+"r": "Fuß",
+"z": "Hier enden die vier Wadenseile. Mit einer Schraube lassen sie sich spannen.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+28
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 1,
+"eur": 0.0
+},
+"Sohle": {
+"n": "Sohle",
+"r": "Fuß",
+"z": "Weiches TPU, damit der Fuß nicht rutscht.",
+"paar": true,
+"weg": {
+"*": [
+0,
+0,
+-32
+]
+},
+"h": "Gedruckt aus TPU",
+"g": 21,
+"eur": 0.6
+},
+"Kabelhalter": {
+"n": "Kabelhalter",
+"r": null,
+"z": "Kleine Ösen, am Knochen mitgedruckt. Das Kabel wird von der offenen Seite eingedrückt.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Gedruckt aus PETG",
+"g": 20,
+"eur": 0.6
+},
+"Motorstecker": {
+"n": "Motorstecker",
+"r": null,
+"z": "XT30(2+2): zwei dicke Kontakte für Strom, zwei kleine für Daten.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Kaufteil, Stecker XT30(2+2)",
+"eur": 3,
+"g": 6
+},
+"Gerätestecker": {
+"n": "Gerätestecker",
+"r": null,
+"z": "Verbindet Kabel und Platine, damit sich jedes Teil einzeln ausbauen lässt.",
+"paar": false,
+"weg": {
+"*": [
+0,
+0,
+0
+]
+},
+"h": "Kaufteil, Stecker",
+"eur": 2,
+"g": 3
+}
+},
+"frames": {
+"becken": [
+0,
+0,
+0
+],
+"taille": [
+0,
+0,
+65
+],
+"rumpf": [
+0,
+0,
+135
+],
+"hals": [
+0,
+0,
+195
+],
+"kopf": [
+0,
+0,
+250
+],
+"kiefer": [
+0,
+0,
+250
+],
+"s1": [
+0,
+75,
+135
+],
+"s2": [
+0,
+125,
+125
+],
+"oberarm": [
+0,
+125,
+60
+],
+"elle": [
+0,
+125,
+5
+],
+"unterarm": [
+0,
+125,
+-50
+],
+"hand": [
+0,
+125,
+-105
+],
+"h1": [
+0,
+40,
+-45
+],
+"h2": [
+0,
+60,
+-85
+],
+"oberschenkel": [
+0,
+72,
+-130
+],
+"unterschenkel": [
+0,
+72,
+-190
+],
+"kreuz": [
+0,
+72,
+-225
+],
+"fuss": [
+0,
+72,
+-260
+]
+},
+"bereich": {
+"kopf": "Kopf und Hals",
+"kiefer": "Kopf und Hals",
+"hals": "Kopf und Hals",
+"rumpf": "Brustkorb",
+"taille": "Becken und Hüfte",
+"becken": "Becken und Hüfte",
+"h1": "Becken und Hüfte",
+"h2": "Becken und Hüfte",
+"s1": "Schulter",
+"s2": "Schulter",
+"oberarm": "Arm",
+"elle": "Arm",
+"unterarm": "Arm",
+"oberschenkel": "Bein",
+"unterschenkel": "Bein",
+"kreuz": "Fuß",
+"fuss": "Fuß"
+},
+"kabel": [
+{
+"id": "Akku",
+"n": "Akkukabel",
+"g": "Vom Akku zu den Verteilern",
+"z": "Bringt den ganzen Strom vom Akku zur Hauptsicherung.",
+"an": [
+"Akku",
+"Stromverteiler"
+],
+"paar": false,
+"bau": "2 × AWG 16",
+"mat": "strom",
+"cm": 4,
+"frei": 0,
+"biege": null,
+"strom": {
+"eff": 2.21,
+"max": 9.6,
+"sicherung": 20,
+"ader": "AWG16",
+"voll": 52.0,
+"abfall": 0.013
+}
+},
+{
+"id": "Ladekabel",
+"n": "Ladekabel",
+"g": "Vom Akku zu den Verteilern",
+"z": "Von der Buchse am Rücken zur Schutzschaltung des Akkus.",
+"an": [
+"Ladebuchse",
+"Stromverteiler"
+],
+"paar": false,
+"bau": "2 × AWG 16",
+"mat": "strom",
+"cm": 8,
+"frei": 0,
+"biege": null
+},
+{
+"id": "Strom Becken",
+"n": "Strom zum Becken",
+"g": "Vom Akku zu den Verteilern",
+"z": "Läuft neben der Taillenachse hinunter und versorgt die Hüfte und beide Beine.",
+"an": [
+"Stromverteiler",
+"Knotenplatine Becken"
+],
+"paar": false,
+"bau": "2 × AWG 16",
+"mat": "strom",
+"cm": 13,
+"frei": 1,
+"biege": 9.4,
+"strom": {
+"eff": 1.68,
+"max": 7.4,
+"sicherung": 15,
+"ader": "AWG16",
+"voll": 40.1,
+"abfall": 0.029
+}
+},
+{
+"id": "Rechner Strom",
+"n": "Strom zum Rechner",
+"g": "Vom Akku zu den Verteilern",
+"z": "5 Volt für den Rechner.",
+"an": [
+"Wandler 12 V",
+"Rechner"
+],
+"paar": false,
+"bau": "3-adrig AWG 22",
+"mat": "strom",
+"cm": 8,
+"frei": 0,
+"biege": null
+},
+{
+"id": "Beinkabel",
+"n": "Beinkabel",
+"g": "Vom Akku zu den Verteilern",
+"z": "Ein einziges Stromkabel geht über die Hüfte, nah an der Drehachse.",
+"an": [
+"Knotenplatine Becken",
+"Knotenplatine Bein"
+],
+"paar": true,
+"bau": "2 × AWG 18 + CAN-Paar AWG 28",
+"mat": "strom",
+"cm": 22,
+"frei": 1,
+"biege": 8.6,
+"strom": {
+"eff": 0.76,
+"max": 4.1,
+"sicherung": 10,
+"ader": "AWG18",
+"voll": 12.3,
+"abfall": 0.044
+}
+},
+{
+"id": "Rumpf beugen",
+"n": "Kabel zum Rumpfmotor",
+"g": "Von den Verteilern zu den Motoren",
+"z": "Versorgt den Motor, der den Oberkörper aufrichtet.",
+"an": [
+"Stromverteiler",
+"Motor Rumpf beugen"
+],
+"paar": false,
+"bau": "2 × AWG 20 + CAN-Paar AWG 28",
+"mat": "strom",
+"cm": 5,
+"frei": 0,
+"biege": null,
+"strom": {
+"eff": 0.04,
+"max": 0.1,
+"sicherung": 5,
+"ader": "AWG20",
+"voll": 3.1,
+"abfall": 0.0
+}
+},
+{
+"id": "Taillenmotor",
+"n": "Kabel zum Taillenmotor",
+"g": "Von den Verteilern zu den Motoren",
+"z": "Versorgt den Motor, der den Oberkörper dreht.",
+"an": [
+"Knotenplatine Becken",
+"Motor Rumpf drehen"
+],
+"paar": false,
+"bau": "2 × AWG 20 + CAN-Paar AWG 28",
+"mat": "strom",
+"cm": 1,
+"frei": 0,
+"biege": null,
+"strom": {
+"eff": 0.08,
+"max": 0.9,
+"sicherung": 5,
+"ader": "AWG20",
+"voll": 3.1,
+"abfall": 0.0
+}
+},
+{
+"id": "Hüftmotor drehen",
+"n": "Kabel Hüfte drehen",
+"g": "Von den Verteilern zu den Motoren",
+"z": "Versorgt den Motor, der das Bein dreht.",
+"an": [
+"Knotenplatine Becken",
+"Motor Huefte drehen"
+],
+"paar": true,
+"bau": "2 × AWG 20 + CAN-Paar AWG 28",
+"mat": "strom",
+"cm": 8,
+"frei": 0,
+"biege": null,
+"strom": {
+"eff": 0.08,
+"max": 0.4,
+"sicherung": 5,
+"ader": "AWG20",
+"voll": 3.1,
+"abfall": 0.002
+}
+},
+{
+"id": "Hüftmotor seitlich",
+"n": "Kabel Hüfte seitlich",
+"g": "Von den Verteilern zu den Motoren",
+"z": "Versorgt den Motor, der das Becken gerade hält.",
+"an": [
+"Knotenplatine Becken",
+"Motor Huefte seitlich"
+],
+"paar": true,
+"bau": "2 × AWG 20 + CAN-Paar AWG 28",
+"mat": "strom",
+"cm": 21,
+"frei": 1,
+"biege": 8.0,
+"strom": {
+"eff": 0.21,
+"max": 0.6,
+"sicherung": 5,
+"ader": "AWG20",
+"voll": 3.1,
+"abfall": 0.009
+}
+},
+{
+"id": "Motorkabel Hüfte",
+"n": "Kabel Hüfte vor",
+"g": "Von den Verteilern zu den Motoren",
+"z": "Vom Verteiler im Bein zum obersten Motor.",
+"an": [
+"Knotenplatine Bein",
+"Motor Huefte vor"
+],
+"paar": true,
+"bau": "2 × AWG 20 + CAN-Paar AWG 28",
+"mat": "strom",
+"cm": 2,
+"frei": 0,
+"biege": null,
+"strom": {
+"eff": 0.37,
+"max": 2.3,
+"sicherung": 5,
+"ader": "AWG20",
+"voll": 3.1,
+"abfall": 0.003
+}
+},
+{
+"id": "Motorkabel Knie",
+"n": "Kabel Knie",
+"g": "Von den Verteilern zu den Motoren",
+"z": "Vom Verteiler im Bein zum Kniemotor.",
+"an": [
+"Knotenplatine Bein",
+"Motor Knie"
+],
+"paar": true,
+"bau": "2 × AWG 20 + CAN-Paar AWG 28",
+"mat": "strom",
+"cm": 2,
+"frei": 0,
+"biege": null,
+"strom": {
+"eff": 0.52,
+"max": 1.7,
+"sicherung": 5,
+"ader": "AWG20",
+"voll": 3.1,
+"abfall": 0.003
+}
+},
+{
+"id": "Motorkabel Wade 1",
+"n": "Kabel Wade 1",
+"g": "Von den Verteilern zu den Motoren",
+"z": "Vom Verteiler im Bein zum ersten Wadenmotor.",
+"an": [
+"Knotenplatine Bein",
+"Motor Wade 1"
+],
+"paar": true,
+"bau": "2 × AWG 20 + CAN-Paar AWG 28",
+"mat": "strom",
+"cm": 2,
+"frei": 0,
+"biege": null,
+"strom": {
+"eff": 0.08,
+"max": 0.4,
+"sicherung": 5,
+"ader": "AWG20",
+"voll": 3.1,
+"abfall": 0.001
+}
+},
+{
+"id": "Motorkabel Wade 2",
+"n": "Kabel Wade 2",
+"g": "Von den Verteilern zu den Motoren",
+"z": "Vom Verteiler im Bein zum zweiten Wadenmotor.",
+"an": [
+"Knotenplatine Bein",
+"Motor Wade 2"
+],
+"paar": true,
+"bau": "2 × AWG 20 + CAN-Paar AWG 28",
+"mat": "strom",
+"cm": 15,
+"frei": 0,
+"biege": null,
+"strom": {
+"eff": 0.08,
+"max": 0.4,
+"sicherung": 5,
+"ader": "AWG20",
+"voll": 3.1,
+"abfall": 0.004
+}
+},
+{
+"id": "Armkabel",
+"n": "Armkabel",
+"g": "Kleine Servos, 12 Volt",
+"z": "Eine Leitung für den ganzen Arm. Jeder Servo zweigt ab, so fließt durch seinen Stecker nur der eigene Strom.",
+"an": [
+"Wandler 12 V",
+"Servo Schulter vor",
+"Servo Schulter seitlich",
+"Servo Oberarm drehen",
+"Servo Ellbogen",
+"Servo Unterarm drehen",
+"Servo Greifen"
+],
+"paar": true,
+"bau": "3-adrig AWG 20",
+"mat": "strom",
+"cm": 86,
+"frei": 5,
+"biege": 7.0
+},
+{
+"id": "Halsservos",
+"n": "Servokabel am Hals",
+"g": "Kleine Servos, 12 Volt",
+"z": "Versorgt die beiden Servos für den Kopf.",
+"an": [
+"Rechner",
+"Servo Kopf drehen",
+"Servo Kopf nicken"
+],
+"paar": false,
+"bau": "3-adrig AWG 22",
+"mat": "strom",
+"cm": 28,
+"frei": 1,
+"biege": 6.8
+},
+{
+"id": "Rückenmark",
+"n": "Rückenmark",
+"g": "Daten und Bedienung",
+"z": "Vier Datenleitungen vom Rechner zu allen großen Motoren.",
+"an": [
+"Rechner",
+"Knotenplatine Becken"
+],
+"paar": false,
+"bau": "4 × CAN-Paar AWG 28",
+"mat": "daten",
+"cm": 32,
+"frei": 1,
+"biege": 8.4
+},
+{
+"id": "Rechner Daten",
+"n": "Rechner an die Servos",
+"g": "Daten und Bedienung",
+"z": "USB zum Adapter für die kleinen Servos.",
+"an": [
+"Rechner",
+"Wandler 12 V"
+],
+"paar": false,
+"bau": "USB, flexibel",
+"mat": "daten",
+"cm": 9,
+"frei": 0,
+"biege": null
+},
+{
+"id": "Kamera",
+"n": "Kamerakabel",
+"g": "Daten und Bedienung",
+"z": "Führt durch den Schädel und am Hals entlang zum Rechner.",
+"an": [
+"Kamera",
+"Rechner"
+],
+"paar": false,
+"bau": "USB, flexibel",
+"mat": "daten",
+"cm": 16,
+"frei": 1,
+"biege": 8.0
+},
+{
+"id": "Fußsensor",
+"n": "Fußsensorkabel",
+"g": "Daten und Bedienung",
+"z": "Meldet, wie stark Ferse und Ballen auf den Boden drücken.",
+"an": [
+"Knotenplatine Bein",
+"Fuß"
+],
+"paar": true,
+"bau": "4-adrig AWG 28",
+"mat": "daten",
+"cm": 58,
+"frei": 2,
+"biege": 6.1
+},
+{
+"id": "Not-Aus",
+"n": "Leitung vom Not-Aus",
+"g": "Daten und Bedienung",
+"z": "Öffnet den Hauptschalter. Reißt die Leitung, geht der Strom ebenfalls aus.",
+"an": [
+"Not-Aus",
+"Stromverteiler"
+],
+"paar": false,
+"bau": "2 × AWG 24",
+"mat": "daten",
+"cm": 17,
+"frei": 0,
+"biege": null
+}
+]
+}

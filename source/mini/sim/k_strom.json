@@ -1,0 +1,90 @@
+{
+ "Akku": {
+  "eff": 2.21,
+  "max": 9.6,
+  "sicherung": 20,
+  "ader": "AWG16",
+  "voll": 52.0,
+  "abfall": 0.013
+ },
+ "Strom Becken": {
+  "eff": 1.68,
+  "max": 7.4,
+  "sicherung": 15,
+  "ader": "AWG16",
+  "voll": 40.1,
+  "abfall": 0.029
+ },
+ "Beinkabel": {
+  "eff": 0.76,
+  "max": 4.1,
+  "sicherung": 10,
+  "ader": "AWG18",
+  "voll": 12.3,
+  "abfall": 0.044
+ },
+ "Rumpf beugen": {
+  "eff": 0.04,
+  "max": 0.1,
+  "sicherung": 5,
+  "ader": "AWG20",
+  "voll": 3.1,
+  "abfall": 0.0
+ },
+ "Taillenmotor": {
+  "eff": 0.08,
+  "max": 0.9,
+  "sicherung": 5,
+  "ader": "AWG20",
+  "voll": 3.1,
+  "abfall": 0.0
+ },
+ "Hüftmotor drehen": {
+  "eff": 0.08,
+  "max": 0.4,
+  "sicherung": 5,
+  "ader": "AWG20",
+  "voll": 3.1,
+  "abfall": 0.002
+ },
+ "Hüftmotor seitlich": {
+  "eff": 0.21,
+  "max": 0.6,
+  "sicherung": 5,
+  "ader": "AWG20",
+  "voll": 3.1,
+  "abfall": 0.009
+ },
+ "Motorkabel Hüfte": {
+  "eff": 0.37,
+  "max": 2.3,
+  "sicherung": 5,
+  "ader": "AWG20",
+  "voll": 3.1,
+  "abfall": 0.003
+ },
+ "Motorkabel Knie": {
+  "eff": 0.52,
+  "max": 1.7,
+  "sicherung": 5,
+  "ader": "AWG20",
+  "voll": 3.1,
+  "abfall": 0.003
+ },
+ "Motorkabel Wade 1": {
+  "eff": 0.08,
+  "max": 0.4,
+  "sicherung": 5,
+  "ader": "AWG20",
+  "voll": 3.1,
+  "abfall": 0.001
+ },
+ "Motorkabel Wade 2": {
+  "eff": 0.08,
+  "max": 0.4,
+  "sicherung": 5,
+  "ader": "AWG20",
+  "voll": 3.1,
+  "abfall": 0.004
+ }
+}

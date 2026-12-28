@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+source/*/build/modell*.npz
+source/*/build/slice_*/
+source/*/build/film_*.npz
+source/*/renders/
+source/*/film/
+source/*/sim/bew_*.npz
+source/mini/cad/profiles/
+source/*/build/form_*.npz
+source/*/build/muster.*

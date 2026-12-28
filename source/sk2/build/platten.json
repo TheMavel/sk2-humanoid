@@ -1,0 +1,369 @@
+[
+ {
+  "farbe": "blue",
+  "platten": [
+   {
+    "name": "blue 1",
+    "teile": [
+     "pulley_trunk_bend_waist",
+     "pulley_hip_side_h2_L",
+     "pulley_hip_side_h2_R",
+     "pulley_hip_front_h2_L",
+     "shoulder_ball_L",
+     "forearm_L",
+     "forearm_R",
+     "pulley_calf_shin_1_L",
+     "pulley_calf_shin_1_R",
+     "pulley_shoulder_front_trunk_L",
+     "pulley_shoulder_front_trunk_R"
+    ],
+    "h": 9.1,
+    "g": 332,
+    "warn": ""
+   },
+   {
+    "name": "blue 2",
+    "teile": [
+     "pulley_hip_front_h2_R",
+     "pulley_shoulder_front_s1_L",
+     "pulley_shoulder_front_s1_R",
+     "shoulder_ball_R",
+     "pulley_elbow_elbow_L",
+     "pulley_elbow_elbow_R",
+     "pulley_hip_side_h1_L",
+     "pulley_hip_side_h1_R",
+     "pulley_trunk_bend_trunk",
+     "pulley_calf_thigh_2_L",
+     "pulley_calf_thigh_2_R",
+     "pulley_knee_L",
+     "pulley_knee_R",
+     "pulley_calf_thigh_1_L",
+     "pulley_calf_thigh_1_R",
+     "pulley_elbow_upperarm_L",
+     "pulley_elbow_upperarm_R",
+     "pulley_calf_shin_2_L",
+     "arm_spring_cam_1_L"
+    ],
+    "h": 10.3,
+    "g": 350,
+    "warn": ""
+   },
+   {
+    "name": "blue 3",
+    "teile": [
+     "pulley_shoulder_side_L",
+     "pulley_shoulder_side_R",
+     "arm_spring_cam_2_L",
+     "arm_spring_cam_2_R",
+     "arm_spring_cam_3_L",
+     "arm_spring_cam_3_R",
+     "pulley_calf_shin_2_R",
+     "pulley_hip_front_thigh_L",
+     "pulley_hip_front_thigh_R",
+     "arm_spring_cam_1_R",
+     "hand_thumb_a_L",
+     "hand_thumb_a_R",
+     "hand_thumb_c_L",
+     "hand_thumb_c_R",
+     "hand_finger1a_L",
+     "hand_finger1a_R",
+     "hand_finger2a_L",
+     "hand_finger2a_R",
+     "hand_finger3a_L",
+     "hand_finger3a_R",
+     "hand_finger4a_L",
+     "hand_finger4a_R",
+     "hand_finger2c_L",
+     "hand_finger2c_R",
+     "hand_finger3c_L",
+     "hand_finger3c_R",
+     "hand_finger1c_L",
+     "hand_finger1c_R",
+     "hand_finger4c_L",
+     "hand_finger4c_R",
+     "foot_rope_anchor_1_L",
+     "foot_rope_anchor_1_R",
+     "foot_rope_anchor_2_L",
+     "foot_rope_anchor_2_R",
+     "foot_rope_anchor_3_L",
+     "foot_rope_anchor_3_R",
+     "foot_rope_anchor_4_L",
+     "foot_rope_anchor_4_R"
+    ],
+    "h": 3.4,
+    "g": 103,
+    "warn": ""
+   }
+  ],
+  "err": "Success."
+ },
+ {
+  "farbe": "black",
+  "platten": [
+   {
+    "name": "black 1",
+    "teile": [
+     "neck",
+     "servo_carrier_L",
+     "head_head_2"
+    ],
+    "h": 3.3,
+    "g": 92,
+    "warn": "Unsupported overhangs were detected.\nModel \"neck_1\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object."
+   },
+   {
+    "name": "black 2",
+    "teile": [
+     "servo_carrier_R",
+     "hand_palm_L",
+     "hand_palm_R",
+     "head_head_1_L",
+     "head_head_1_R"
+    ],
+    "h": 2.9,
+    "g": 91,
+    "warn": ""
+   }
+  ],
+  "err": "Success."
+ },
+ {
+  "farbe": "white",
+  "platten": [
+   {
+    "name": "white 1",
+    "teile": [
+     "ribcage_top_half"
+    ],
+    "h": 31.8,
+    "g": 933,
+    "warn": ""
+   },
+   {
+    "name": "white 2",
+    "teile": [
+     "pelvis"
+    ],
+    "h": 12.1,
+    "g": 394,
+    "warn": ""
+   },
+   {
+    "name": "white 3",
+    "teile": [
+     "ribs_sternum"
+    ],
+    "h": 15.0,
+    "g": 304,
+    "warn": ""
+   },
+   {
+    "name": "white 4",
+    "teile": [
+     "ribcage_bottom_half"
+    ],
+    "h": 15.8,
+    "g": 455,
+    "warn": ""
+   },
+   {
+    "name": "white 5",
+    "teile": [
+     "shoulder_girdle_L",
+     "hip_joint_lower_L",
+     "hand_finger2a_L",
+     "hand_finger2a_R",
+     "hand_thumb_a_L"
+    ],
+    "h": 11.1,
+    "g": 349,
+    "warn": ""
+   },
+   {
+    "name": "white 6",
+    "teile": [
+     "shoulder_girdle_R",
+     "hip_joint_lower_R",
+     "hand_thumb_a_R",
+     "vertebra_2",
+     "vertebra_3"
+    ],
+    "h": 11.7,
+    "g": 364,
+    "warn": ""
+   },
+   {
+    "name": "white 7",
+    "teile": [
+     "head_head",
+     "waist_joint_2",
+     "vertebra_1",
+     "vertebra_4",
+     "elbow_part_1_L"
+    ],
+    "h": 29.3,
+    "g": 1182,
+    "warn": "Unsupported overhangs were detected.\nModel \"head_head_1\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object."
+   },
+   {
+    "name": "white 8",
+    "teile": [
+     "head_jaw",
+     "shin_1_bottom_half_L",
+     "shin_1_bottom_half_R",
+     "deltoid_cage_L",
+     "hand_finger2b_L"
+    ],
+    "h": 16.0,
+    "g": 477,
+    "warn": ""
+   },
+   {
+    "name": "white 9",
+    "teile": [
+     "thigh_top_half_L",
+     "deltoid_cage_R",
+     "waist_joint_1",
+     "shoulder_yoke_L",
+     "elbow_part_1_R"
+    ],
+    "h": 19.2,
+    "g": 606,
+    "warn": ""
+   },
+   {
+    "name": "white 10",
+    "teile": [
+     "thigh_top_half_R",
+     "shoulder_yoke_R",
+     "neck_1",
+     "hand_palm_1_L",
+     "hand_finger3a_L"
+    ],
+    "h": 17.1,
+    "g": 489,
+    "warn": "Unsupported overhangs were detected.\nModel \"hand_palm_1_L_1\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object."
+   },
+   {
+    "name": "white 11",
+    "teile": [
+     "thigh_bottom_half_L",
+     "thigh_bottom_half_R",
+     "hand_palm_1_R",
+     "hand_finger3a_R",
+     "hand_finger1a_L"
+    ],
+    "h": 21.5,
+    "g": 596,
+    "warn": "Unsupported overhangs were detected.\nModel \"hand_palm_1_R_1\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object."
+   },
+   {
+    "name": "white 12",
+    "teile": [
+     "elbow_part_2_L",
+     "elbow_part_2_R",
+     "upper_arm_L",
+     "upper_arm_R"
+    ],
+    "h": 23.4,
+    "g": 556,
+    "warn": ""
+   },
+   {
+    "name": "white 13",
+    "teile": [
+     "forearm_L",
+     "forearm_R",
+     "shin_1_top_half_L",
+     "shin_1_top_half_R"
+    ],
+    "h": 31.4,
+    "g": 924,
+    "warn": ""
+   },
+   {
+    "name": "white 14",
+    "teile": [
+     "foot_L",
+     "hand_thumb_c_L",
+     "hand_thumb_c_R"
+    ],
+    "h": 7.9,
+    "g": 255,
+    "warn": ""
+   },
+   {
+    "name": "white 15",
+    "teile": [
+     "foot_R"
+    ],
+    "h": 7.4,
+    "g": 240,
+    "warn": ""
+   },
+   {
+    "name": "white 16",
+    "teile": [
+     "hip_joint_upper_L",
+     "hip_joint_upper_R",
+     "hand_finger1a_R",
+     "hand_thumb_b_L",
+     "hand_thumb_b_R",
+     "hand_finger4a_L",
+     "hand_finger4a_R",
+     "hand_finger2b_R",
+     "neck_2",
+     "hand_palm_2_L"
+    ],
+    "h": 7.7,
+    "g": 284,
+    "warn": ""
+   },
+   {
+    "name": "white 17",
+    "teile": [
+     "neck_3",
+     "neck_4",
+     "neck_5",
+     "hand_finger3b_L",
+     "hand_finger3b_R",
+     "hand_finger1b_L",
+     "hand_finger1b_R",
+     "hand_palm_2_R",
+     "hand_palm_3_L",
+     "hand_palm_3_R",
+     "shin_2_L",
+     "shin_2_R",
+     "shin_3_L",
+     "shin_3_R",
+     "hand_finger2c_L",
+     "hand_finger2c_R"
+    ],
+    "h": 3.4,
+    "g": 86,
+    "warn": ""
+   },
+   {
+    "name": "white 18",
+    "teile": [
+     "hand_finger3c_L",
+     "hand_finger3c_R",
+     "shin_4_L",
+     "shin_4_R",
+     "shin_5_L",
+     "shin_5_R",
+     "hand_finger4b_L",
+     "hand_finger4b_R",
+     "hand_finger1c_L",
+     "hand_finger1c_R",
+     "hand_finger4c_L",
+     "hand_finger4c_R"
+    ],
+    "h": 2.1,
+    "g": 52,
+    "warn": ""
+   }
+  ],
+  "err": "Success."
+ }
+]

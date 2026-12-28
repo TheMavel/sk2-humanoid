@@ -1,0 +1,62 @@
+{
+ "boxen": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 42
+ },
+ "drehen": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 48
+ },
+ "gehen": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 55
+ },
+ "gruss": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 44
+ },
+ "hocke": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 34
+ },
+ "kiste": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 51
+ },
+ "schuss": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 23
+ },
+ "sitzen": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 43
+ },
+ "sprung": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 23
+ },
+ "tanz": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 87
+ },
+ "treppe": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 55
+ },
+ "waage": {
+  "koll": {},
+  "seil": {},
+  "haltungen": 46
+ }
+}

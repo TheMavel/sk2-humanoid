@@ -1,0 +1,159 @@
+{
+ "U": 43.2,
+ "leitungen": [
+  {
+   "name": "Akku",
+   "kabel": [
+    "Akku"
+   ],
+   "ader": "AWG 14",
+   "von": "Akku",
+   "bis": "Stromverteiler",
+   "laenge": 0.03,
+   "eff": 4.9,
+   "max": 9.0,
+   "min": 2.1,
+   "voll": 79.7,
+   "sicherung": 40,
+   "abfall_eff": 0.003,
+   "abfall_voll": 0.04,
+   "waerme": 0.01
+  },
+  {
+   "name": "Strom zum Becken",
+   "kabel": [
+    "Strom Becken"
+   ],
+   "ader": "AWG 14",
+   "von": "Stromverteiler",
+   "bis": "zwei Platinen im Becken",
+   "laenge": 0.42,
+   "eff": 4.2,
+   "max": 8.4,
+   "min": 1.6,
+   "voll": 45.9,
+   "sicherung": 30,
+   "abfall_eff": 0.029,
+   "abfall_voll": 0.32,
+   "waerme": 0.12
+  },
+  {
+   "name": "Strom in der Wirbelsäule",
+   "kabel": [
+    "Strom Wirbelsäule"
+   ],
+   "ader": "AWG 16",
+   "von": "Stromverteiler",
+   "bis": "vier Platinen in den Wirbeln",
+   "laenge": 0.2,
+   "eff": 0.4,
+   "max": 1.0,
+   "min": 0.2,
+   "voll": 34.8,
+   "sicherung": 20,
+   "abfall_eff": 0.003,
+   "abfall_voll": 0.22,
+   "waerme": 0.0
+  },
+  {
+   "name": "Bein, Hüfte bis Wade",
+   "kabel": [
+    "Beinkabel"
+   ],
+   "ader": "AWG 16",
+   "von": "Platine im Becken",
+   "bis": "Wade 2",
+   "laenge": 0.82,
+   "eff": 1.8,
+   "max": 4.5,
+   "min": -0.8,
+   "voll": 14.1,
+   "sicherung": 15,
+   "abfall_eff": 0.046,
+   "abfall_voll": 0.36,
+   "waerme": 0.08
+  },
+  {
+   "name": "Hüftgelenk",
+   "kabel": [
+    "Hüftkabel"
+   ],
+   "ader": "AWG 16",
+   "von": "Platine im Becken",
+   "bis": "Hüfte seitlich",
+   "laenge": 0.23,
+   "eff": 0.9,
+   "max": 3.0,
+   "min": -0.0,
+   "voll": 7.0,
+   "sicherung": 10,
+   "abfall_eff": 0.007,
+   "abfall_voll": 0.05,
+   "waerme": 0.01
+  },
+  {
+   "name": "Taille",
+   "kabel": [
+    "Taillenkabel"
+   ],
+   "ader": "AWG 16",
+   "von": "Platine im Becken",
+   "bis": "Rumpf drehen",
+   "laenge": 0.08,
+   "eff": 0.2,
+   "max": 1.0,
+   "min": -0.0,
+   "voll": 3.6,
+   "sicherung": 10,
+   "abfall_eff": 0.001,
+   "abfall_voll": 0.01,
+   "waerme": 0.0
+  },
+  {
+   "name": "Rumpf beugen",
+   "kabel": [
+    "Rumpf beugen"
+   ],
+   "ader": "AWG 16",
+   "von": "Wirbel 4",
+   "bis": "Rumpf beugen",
+   "laenge": 0.18,
+   "eff": 0.0,
+   "max": 0.2,
+   "min": -0.0,
+   "voll": 3.4,
+   "sicherung": 10,
+   "abfall_eff": 0.0,
+   "abfall_voll": 0.02,
+   "waerme": 0.0
+  },
+  {
+   "name": "Arm",
+   "kabel": [
+    "Armkabel links, Anfang",
+    "Armkabel"
+   ],
+   "ader": "AWG 18",
+   "von": "Wirbel 2",
+   "bis": "Handplatine",
+   "laenge": 1.38,
+   "eff": 0.2,
+   "max": 0.8,
+   "min": 0.1,
+   "voll": 15.7,
+   "sicherung": 10,
+   "abfall_eff": 0.013,
+   "abfall_voll": 1.05,
+   "waerme": 0.0
+  }
+ ],
+ "meter": 11.5,
+ "stueck": 25,
+ "masse": 0.27,
+ "leistung": {
+  "mittel": 169.4753173625131,
+  "eff": 187.72355954332315,
+  "max": 364.9492256085364,
+  "min": 66.02257810890377
+ }
+}

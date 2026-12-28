@@ -1,0 +1,36 @@
+name: I printed something
+description: Show what you printed or built, also when it failed
+title: "[Build] "
+labels: ["build report"]
+body:
+  - type: dropdown
+    id: robot
+    attributes:
+      label: Which robot?
+      options: [SK-2 Mini, SK-2, Mini skull]
+    validations:
+      required: true
+  - type: input
+    id: parts
+    attributes:
+      label: Which parts?
+      placeholder: thigh_1_L.stl, shin_1_L.stl
+    validations:
+      required: true
+  - type: input
+    id: printer
+    attributes:
+      label: Printer, material and settings
+      placeholder: P2S, PETG, 0.2 mm, 4 walls, 100 % infill
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos or video
+      description: Drag files into this field.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What worked, what did not?
+      description: Fit, play, broken spots, supports that were hard to remove, changes you made

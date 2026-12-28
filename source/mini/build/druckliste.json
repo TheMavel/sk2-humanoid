@@ -1,0 +1,2212 @@
+[
+{
+"datei": "pelvis",
+"ordner": "1_white_PETG",
+"teil": "Becken",
+"glied": "becken",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 65.47,
+"gr": [
+91.5,
+167.8,
+72.0
+],
+"halter": 18,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 0,
+"ueberhang": 5212,
+"hoehe": 167.8,
+"breite": [
+79.0,
+78.2
+]
+},
+{
+"datei": "waist_joint",
+"ordner": "1_white_PETG",
+"teil": "Taillengelenk",
+"glied": "taille",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 30.42,
+"gr": [
+57.6,
+54.8,
+48.4
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 696,
+"ueberhang": 1584,
+"hoehe": 48.4,
+"breite": [
+56.9,
+56.9
+]
+},
+{
+"datei": "pulley_trunk_bend_trunk",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Rumpf beugen",
+"glied": "rumpf",
+"farbe": "blau",
+"seite": "C",
+"stueck": 1,
+"cm3": 2.59,
+"gr": [
+25.6,
+6.0,
+25.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 482,
+"ueberhang": 137,
+"hoehe": 6.0,
+"breite": [
+25.6,
+25.6
+]
+},
+{
+"datei": "pulley_trunk_bend_waist",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Rumpf beugen",
+"glied": "taille",
+"farbe": "blau",
+"seite": "C",
+"stueck": 1,
+"cm3": 10.39,
+"gr": [
+58.6,
+6.0,
+58.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 1858,
+"ueberhang": 333,
+"hoehe": 6.0,
+"breite": [
+58.6,
+58.6
+]
+},
+{
+"datei": "ribcage_1",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 170.92,
+"gr": [
+88.7,
+179.0,
+194.8
+],
+"halter": 15,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 1789,
+"ueberhang": 11261,
+"hoehe": 194.8,
+"breite": [
+157.3,
+157.3
+]
+},
+{
+"datei": "ribcage_2",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 5.2,
+"gr": [
+33.3,
+82.8,
+41.7
+],
+"halter": 2,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 86,
+"ueberhang": 593,
+"hoehe": 33.3,
+"breite": [
+62.6,
+62.6
+]
+},
+{
+"datei": "ribcage_3",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 1.0,
+"gr": [
+32.9,
+11.7,
+13.9
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 43,
+"ueberhang": 0,
+"hoehe": 32.9,
+"breite": [
+12.9,
+12.8
+]
+},
+{
+"datei": "ribcage_4",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 0.99,
+"gr": [
+32.9,
+11.7,
+13.9
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 43,
+"ueberhang": 0,
+"hoehe": 32.9,
+"breite": [
+12.9,
+12.8
+]
+},
+{
+"datei": "ribcage_5",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 0.91,
+"gr": [
+3.0,
+27.0,
+25.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 257,
+"ueberhang": 0,
+"hoehe": 3.0,
+"breite": [
+27.0,
+25.0
+]
+},
+{
+"datei": "ribcage_6",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 0.75,
+"gr": [
+20.2,
+8.3,
+8.8
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 66,
+"ueberhang": 26,
+"hoehe": 8.0,
+"breite": [
+18.0,
+17.8
+]
+},
+{
+"datei": "ribcage_7",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 0.75,
+"gr": [
+20.2,
+8.3,
+8.8
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 66,
+"ueberhang": 25,
+"hoehe": 8.0,
+"breite": [
+18.0,
+17.8
+]
+},
+{
+"datei": "ribcage_8",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 0.71,
+"gr": [
+20.2,
+8.3,
+7.9
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 62,
+"ueberhang": 31,
+"hoehe": 7.8,
+"breite": [
+18.0,
+17.8
+]
+},
+{
+"datei": "ribcage_9",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 0.71,
+"gr": [
+20.2,
+8.3,
+7.9
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 62,
+"ueberhang": 31,
+"hoehe": 7.8,
+"breite": [
+18.0,
+17.8
+]
+},
+{
+"datei": "ribcage_10",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 0.71,
+"gr": [
+20.2,
+7.8,
+9.3
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 57,
+"ueberhang": 22,
+"hoehe": 7.8,
+"breite": [
+17.9,
+17.8
+]
+},
+{
+"datei": "ribcage_11",
+"ordner": "1_white_PETG",
+"teil": "Brustkorb",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 0.71,
+"gr": [
+20.2,
+7.8,
+9.3
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 57,
+"ueberhang": 22,
+"hoehe": 7.8,
+"breite": [
+17.9,
+17.8
+]
+},
+{
+"datei": "spine_cover",
+"ordner": "1_white_PETG",
+"teil": "Rückgrat",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 12.41,
+"gr": [
+24.6,
+75.4,
+80.3
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 0,
+"ueberhang": 212,
+"hoehe": 55.9,
+"breite": [
+80.3,
+55.9
+]
+},
+{
+"datei": "ribs_sternum",
+"ordner": "1_white_PETG",
+"teil": "Rippen und Brustbein",
+"glied": "rumpf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 22.65,
+"gr": [
+56.3,
+173.5,
+108.1
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 0,
+"ueberhang": 1807,
+"hoehe": 173.5,
+"breite": [
+87.3,
+86.1
+]
+},
+{
+"datei": "shoulder_head",
+"ordner": "1_white_PETG",
+"teil": "Schulterkopf",
+"glied": "s1",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 21.72,
+"gr": [
+36.0,
+47.5,
+56.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 663,
+"ueberhang": 372,
+"hoehe": 56.6,
+"breite": [
+47.5,
+36.0
+]
+},
+{
+"datei": "shoulder_cap",
+"ordner": "2_blue_PETG",
+"teil": "Schulterkappe",
+"glied": "s1",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 6.1,
+"gr": [
+60.1,
+46.6,
+25.5
+],
+"halter": 2,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 287,
+"ueberhang": 683,
+"hoehe": 25.5,
+"breite": [
+52.5,
+52.3
+]
+},
+{
+"datei": "shoulder_fork_upperarm",
+"ordner": "1_white_PETG",
+"teil": "Schultergabel",
+"glied": "oberarm",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 5.75,
+"gr": [
+30.0,
+30.0,
+11.1
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 706,
+"ueberhang": 0,
+"hoehe": 11.1,
+"breite": [
+30.0,
+30.0
+]
+},
+{
+"datei": "shoulder_fork_s2_1",
+"ordner": "1_white_PETG",
+"teil": "Schultergabel",
+"glied": "s2",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 14.85,
+"gr": [
+64.8,
+44.0,
+50.6
+],
+"halter": 1,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 1143,
+"ueberhang": 1255,
+"hoehe": 50.6,
+"breite": [
+57.6,
+57.6
+]
+},
+{
+"datei": "shoulder_fork_s2_2",
+"ordner": "1_white_PETG",
+"teil": "Schultergabel",
+"glied": "s2",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 9.8,
+"gr": [
+47.2,
+27.4,
+33.2
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 1158,
+"ueberhang": 50,
+"hoehe": 33.2,
+"breite": [
+47.2,
+27.4
+]
+},
+{
+"datei": "shoulder_axle_caps_1",
+"ordner": "2_blue_PETG",
+"teil": "Achsen und Kappen Schulter",
+"glied": "s2",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.31,
+"gr": [
+1.4,
+17.0,
+17.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 205,
+"ueberhang": 0,
+"hoehe": 1.4,
+"breite": [
+17.0,
+17.0
+]
+},
+{
+"datei": "shoulder_axle_caps_2",
+"ordner": "2_blue_PETG",
+"teil": "Achsen und Kappen Schulter",
+"glied": "s2",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.31,
+"gr": [
+1.4,
+17.0,
+17.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 205,
+"ueberhang": 0,
+"hoehe": 1.4,
+"breite": [
+17.0,
+17.0
+]
+},
+{
+"datei": "upper_arm",
+"ordner": "1_white_PETG",
+"teil": "Oberarm",
+"glied": "oberarm",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 30.66,
+"gr": [
+45.5,
+49.1,
+103.5
+],
+"halter": 3,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 545,
+"ueberhang": 1496,
+"hoehe": 103.5,
+"breite": [
+49.1,
+45.5
+]
+},
+{
+"datei": "pulley_elbow_elbow",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Ellbogen",
+"glied": "elle",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 3.02,
+"gr": [
+31.6,
+6.0,
+31.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 568,
+"ueberhang": 172,
+"hoehe": 6.0,
+"breite": [
+31.6,
+31.6
+]
+},
+{
+"datei": "pulley_elbow_upperarm",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Ellbogen",
+"glied": "oberarm",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 4.08,
+"gr": [
+31.6,
+6.0,
+31.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 744,
+"ueberhang": 172,
+"hoehe": 6.0,
+"breite": [
+31.6,
+31.6
+]
+},
+{
+"datei": "elbow_part_elbow_1",
+"ordner": "1_white_PETG",
+"teil": "Ellbogenteil",
+"glied": "elle",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 15.08,
+"gr": [
+71.8,
+44.0,
+50.6
+],
+"halter": 1,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 1143,
+"ueberhang": 1289,
+"hoehe": 50.6,
+"breite": [
+59.2,
+59.0
+]
+},
+{
+"datei": "elbow_part_elbow_2",
+"ordner": "1_white_PETG",
+"teil": "Ellbogenteil",
+"glied": "elle",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 13.62,
+"gr": [
+47.0,
+48.4,
+37.8
+],
+"halter": 2,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 581,
+"ueberhang": 539,
+"hoehe": 48.4,
+"breite": [
+44.5,
+43.8
+]
+},
+{
+"datei": "elbow_part_forearm",
+"ordner": "1_white_PETG",
+"teil": "Ellbogenteil",
+"glied": "unterarm",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 5.75,
+"gr": [
+30.0,
+30.0,
+11.1
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 706,
+"ueberhang": 0,
+"hoehe": 11.1,
+"breite": [
+30.0,
+30.0
+]
+},
+{
+"datei": "forearm",
+"ordner": "1_white_PETG",
+"teil": "Unterarm",
+"glied": "unterarm",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 18.44,
+"gr": [
+37.4,
+55.8,
+65.0
+],
+"halter": 2,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 582,
+"ueberhang": 1046,
+"hoehe": 65.0,
+"breite": [
+49.3,
+48.4
+]
+},
+{
+"datei": "pulley_grip",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Greifen",
+"glied": "unterarm",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 1.56,
+"gr": [
+5.0,
+21.6,
+21.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 339,
+"ueberhang": 113,
+"hoehe": 5.0,
+"breite": [
+21.6,
+21.6
+]
+},
+{
+"datei": "hand_thumb_a",
+"ordner": "1_white_PETG",
+"teil": "Hand",
+"glied": "da",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 2.96,
+"gr": [
+12.0,
+12.6,
+37.2
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 155,
+"ueberhang": 307,
+"hoehe": 12.6,
+"breite": [
+29.6,
+29.6
+]
+},
+{
+"datei": "hand_thumb_b",
+"ordner": "2_blue_PETG",
+"teil": "Hand",
+"glied": "db",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.45,
+"gr": [
+4.8,
+10.6,
+17.1
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 146,
+"ueberhang": 0,
+"hoehe": 4.8,
+"breite": [
+14.9,
+14.9
+]
+},
+{
+"datei": "hand_thumb_b",
+"ordner": "1_white_PETG",
+"teil": "Hand",
+"glied": "db",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 2.58,
+"gr": [
+11.4,
+11.5,
+32.3
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 5,
+"ueberhang": 45,
+"hoehe": 32.3,
+"breite": [
+11.5,
+11.4
+]
+},
+{
+"datei": "hand_finger1a",
+"ordner": "1_white_PETG",
+"teil": "Hand",
+"glied": "f1a",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 2.53,
+"gr": [
+11.4,
+11.9,
+35.7
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 145,
+"ueberhang": 279,
+"hoehe": 11.9,
+"breite": [
+28.3,
+28.3
+]
+},
+{
+"datei": "hand_finger1b",
+"ordner": "2_blue_PETG",
+"teil": "Hand",
+"glied": "f1b",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.36,
+"gr": [
+4.4,
+9.9,
+15.9
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 127,
+"ueberhang": 0,
+"hoehe": 4.4,
+"breite": [
+13.9,
+13.9
+]
+},
+{
+"datei": "hand_finger1b",
+"ordner": "1_white_PETG",
+"teil": "Hand",
+"glied": "f1b",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 2.09,
+"gr": [
+10.7,
+10.8,
+30.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 4,
+"ueberhang": 39,
+"hoehe": 30.0,
+"breite": [
+10.8,
+10.7
+]
+},
+{
+"datei": "hand_finger2a",
+"ordner": "1_white_PETG",
+"teil": "Hand",
+"glied": "f2a",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 2.82,
+"gr": [
+11.4,
+11.9,
+38.7
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 145,
+"ueberhang": 309,
+"hoehe": 11.9,
+"breite": [
+30.5,
+30.5
+]
+},
+{
+"datei": "hand_finger2b",
+"ordner": "2_blue_PETG",
+"teil": "Hand",
+"glied": "f2b",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.39,
+"gr": [
+4.4,
+9.9,
+16.9
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 136,
+"ueberhang": 0,
+"hoehe": 4.4,
+"breite": [
+14.6,
+14.6
+]
+},
+{
+"datei": "hand_finger2b",
+"ordner": "1_white_PETG",
+"teil": "Hand",
+"glied": "f2b",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 2.27,
+"gr": [
+10.7,
+10.8,
+32.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 4,
+"ueberhang": 39,
+"hoehe": 32.0,
+"breite": [
+10.8,
+10.7
+]
+},
+{
+"datei": "hand_finger3a",
+"ordner": "1_white_PETG",
+"teil": "Hand",
+"glied": "f3a",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 2.43,
+"gr": [
+11.4,
+11.9,
+34.7
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 145,
+"ueberhang": 270,
+"hoehe": 11.9,
+"breite": [
+27.6,
+27.6
+]
+},
+{
+"datei": "hand_finger3b",
+"ordner": "2_blue_PETG",
+"teil": "Hand",
+"glied": "f3b",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.35,
+"gr": [
+4.4,
+9.9,
+15.4
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 123,
+"ueberhang": 0,
+"hoehe": 4.4,
+"breite": [
+13.5,
+13.5
+]
+},
+{
+"datei": "hand_finger3b",
+"ordner": "1_white_PETG",
+"teil": "Hand",
+"glied": "f3b",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 2.0,
+"gr": [
+10.7,
+10.8,
+29.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 4,
+"ueberhang": 39,
+"hoehe": 29.0,
+"breite": [
+10.8,
+10.7
+]
+},
+{
+"datei": "hand_palm_1",
+"ordner": "1_white_PETG",
+"teil": "Hand",
+"glied": "hand",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 21.36,
+"gr": [
+19.3,
+46.1,
+52.8
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 552,
+"ueberhang": 275,
+"hoehe": 52.8,
+"breite": [
+39.5,
+39.5
+]
+},
+{
+"datei": "hand_palm_2",
+"ordner": "1_white_PETG",
+"teil": "Hand",
+"glied": "hand",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.5,
+"gr": [
+2.4,
+19.5,
+16.5
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 191,
+"ueberhang": 0,
+"hoehe": 2.4,
+"breite": [
+18.3,
+18.0
+]
+},
+{
+"datei": "grip_equalizer_1",
+"ordner": "2_blue_PETG",
+"teil": "Kraftwippe",
+"glied": "hand",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.21,
+"gr": [
+2.6,
+22.0,
+4.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 66,
+"ueberhang": 0,
+"hoehe": 2.6,
+"breite": [
+16.7,
+16.7
+]
+},
+{
+"datei": "grip_equalizer_2",
+"ordner": "2_blue_PETG",
+"teil": "Kraftwippe",
+"glied": "hand",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.15,
+"gr": [
+2.6,
+16.0,
+4.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 46,
+"ueberhang": 0,
+"hoehe": 2.6,
+"breite": [
+12.4,
+12.4
+]
+},
+{
+"datei": "grip_equalizer_3",
+"ordner": "2_blue_PETG",
+"teil": "Kraftwippe",
+"glied": "hand",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.15,
+"gr": [
+2.6,
+16.0,
+4.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 46,
+"ueberhang": 0,
+"hoehe": 2.6,
+"breite": [
+12.4,
+12.4
+]
+},
+{
+"datei": "neck",
+"ordner": "3_black_PETG",
+"teil": "Hals",
+"glied": "hals",
+"farbe": "schwarz",
+"seite": "C",
+"stueck": 1,
+"cm3": 12.05,
+"gr": [
+34.0,
+46.4,
+42.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 546,
+"ueberhang": 539,
+"hoehe": 42.6,
+"breite": [
+44.4,
+44.4
+]
+},
+{
+"datei": "neck_axle_caps_1",
+"ordner": "2_blue_PETG",
+"teil": "Achsen und Kappen Hals",
+"glied": "hals",
+"farbe": "blau",
+"seite": "C",
+"stueck": 1,
+"cm3": 0.13,
+"gr": [
+12.0,
+1.2,
+12.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 100,
+"ueberhang": 0,
+"hoehe": 1.2,
+"breite": [
+12.0,
+12.0
+]
+},
+{
+"datei": "neck_axle_caps_2",
+"ordner": "2_blue_PETG",
+"teil": "Achsen und Kappen Hals",
+"glied": "hals",
+"farbe": "blau",
+"seite": "C",
+"stueck": 1,
+"cm3": 0.13,
+"gr": [
+12.0,
+1.2,
+12.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 100,
+"ueberhang": 0,
+"hoehe": 1.2,
+"breite": [
+12.0,
+12.0
+]
+},
+{
+"datei": "head",
+"ordner": "2_blue_PETG",
+"teil": "Kopf",
+"glied": "kopf",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 1.14,
+"gr": [
+15.0,
+18.4,
+15.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 105,
+"ueberhang": 32,
+"hoehe": 18.4,
+"breite": [
+15.0,
+15.0
+]
+},
+{
+"datei": "head_1",
+"ordner": "1_white_PETG",
+"teil": "Kopf",
+"glied": "kopf",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 126.4,
+"gr": [
+111.3,
+82.4,
+87.4
+],
+"halter": 3,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 62,
+"ueberhang": 5339,
+"hoehe": 111.3,
+"breite": [
+87.4,
+82.4
+]
+},
+{
+"datei": "head_2",
+"ordner": "1_white_PETG",
+"teil": "Kopf",
+"glied": "kopf",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.94,
+"gr": [
+19.0,
+12.0,
+18.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 204,
+"ueberhang": 0,
+"hoehe": 18.0,
+"breite": [
+19.0,
+12.0
+]
+},
+{
+"datei": "head_1",
+"ordner": "3_black_PETG",
+"teil": "Kopf",
+"glied": "kopf",
+"farbe": "schwarz",
+"seite": "C",
+"stueck": 1,
+"cm3": 3.47,
+"gr": [
+26.2,
+37.6,
+13.2
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 555,
+"ueberhang": 0,
+"hoehe": 13.2,
+"breite": [
+35.5,
+35.5
+]
+},
+{
+"datei": "head_2",
+"ordner": "3_black_PETG",
+"teil": "Kopf",
+"glied": "kopf",
+"farbe": "schwarz",
+"seite": "L",
+"stueck": 2,
+"cm3": 1.15,
+"gr": [
+5.1,
+21.4,
+16.9
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 175,
+"ueberhang": 0,
+"hoehe": 5.1,
+"breite": [
+21.4,
+16.9
+]
+},
+{
+"datei": "jaw",
+"ordner": "1_white_PETG",
+"teil": "Kiefer",
+"glied": "kiefer",
+"farbe": "weiss",
+"seite": "C",
+"stueck": 1,
+"cm3": 16.03,
+"gr": [
+58.8,
+75.0,
+43.3
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 1,
+"ueberhang": 702,
+"hoehe": 58.8,
+"breite": [
+73.3,
+73.3
+]
+},
+{
+"datei": "hip_joint_upper",
+"ordner": "1_white_PETG",
+"teil": "Hüftgelenk oben",
+"glied": "h1",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 34.3,
+"gr": [
+64.0,
+52.0,
+89.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 975,
+"ueberhang": 1438,
+"hoehe": 64.0,
+"breite": [
+75.0,
+75.0
+]
+},
+{
+"datei": "pulley_hip_side_h1",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Huefte seitlich",
+"glied": "h1",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 4.08,
+"gr": [
+6.0,
+31.6,
+31.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 744,
+"ueberhang": 172,
+"hoehe": 6.0,
+"breite": [
+31.6,
+31.6
+]
+},
+{
+"datei": "pulley_hip_side_h2",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Huefte seitlich",
+"glied": "h2",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 11.24,
+"gr": [
+6.0,
+59.6,
+59.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 2003,
+"ueberhang": 339,
+"hoehe": 6.0,
+"breite": [
+59.6,
+59.6
+]
+},
+{
+"datei": "hip_cross",
+"ordner": "1_white_PETG",
+"teil": "Hüftkreuz",
+"glied": "h2",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 15.09,
+"gr": [
+28.4,
+30.4,
+25.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 329,
+"ueberhang": 154,
+"hoehe": 30.4,
+"breite": [
+28.4,
+25.6
+]
+},
+{
+"datei": "pulley_hip_front_h2",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Huefte vor",
+"glied": "h2",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 7.89,
+"gr": [
+51.6,
+6.0,
+51.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 1425,
+"ueberhang": 292,
+"hoehe": 6.0,
+"breite": [
+51.6,
+51.6
+]
+},
+{
+"datei": "pulley_hip_front_thigh",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Huefte vor",
+"glied": "oberschenkel",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 3.05,
+"gr": [
+27.6,
+6.0,
+27.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 563,
+"ueberhang": 148,
+"hoehe": 6.0,
+"breite": [
+27.6,
+27.6
+]
+},
+{
+"datei": "thigh_1",
+"ordner": "1_white_PETG",
+"teil": "Oberschenkel",
+"glied": "oberschenkel",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 126.96,
+"gr": [
+90.9,
+86.9,
+247.2
+],
+"halter": 6,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 48,
+"ueberhang": 2956,
+"hoehe": 247.2,
+"breite": [
+90.9,
+86.9
+]
+},
+{
+"datei": "thigh_2",
+"ordner": "1_white_PETG",
+"teil": "Oberschenkel",
+"glied": "oberschenkel",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.82,
+"gr": [
+8.0,
+50.4,
+11.2
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 39,
+"ueberhang": 65,
+"hoehe": 8.0,
+"breite": [
+37.4,
+37.0
+]
+},
+{
+"datei": "thigh_3",
+"ordner": "1_white_PETG",
+"teil": "Oberschenkel",
+"glied": "oberschenkel",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.77,
+"gr": [
+8.0,
+42.8,
+10.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 39,
+"ueberhang": 51,
+"hoehe": 8.0,
+"breite": [
+33.2,
+32.4
+]
+},
+{
+"datei": "pulley_knee",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Knie",
+"glied": "oberschenkel",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 4.08,
+"gr": [
+31.6,
+6.0,
+31.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 744,
+"ueberhang": 172,
+"hoehe": 6.0,
+"breite": [
+31.6,
+31.6
+]
+},
+{
+"datei": "pulley_calf_thigh_1",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Wade",
+"glied": "oberschenkel",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 4.08,
+"gr": [
+31.6,
+6.0,
+31.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 744,
+"ueberhang": 172,
+"hoehe": 6.0,
+"breite": [
+31.6,
+31.6
+]
+},
+{
+"datei": "pulley_calf_thigh_2",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Wade",
+"glied": "oberschenkel",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 4.08,
+"gr": [
+31.6,
+6.0,
+31.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 744,
+"ueberhang": 172,
+"hoehe": 6.0,
+"breite": [
+31.6,
+31.6
+]
+},
+{
+"datei": "pulley_calf_shin_1",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Wade",
+"glied": "unterschenkel",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 3.08,
+"gr": [
+31.6,
+5.0,
+31.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 659,
+"ueberhang": 172,
+"hoehe": 5.0,
+"breite": [
+31.6,
+31.6
+]
+},
+{
+"datei": "pulley_calf_shin_2",
+"ordner": "2_blue_PETG",
+"teil": "Seilscheibe Wade",
+"glied": "unterschenkel",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 1.13,
+"gr": [
+21.6,
+5.0,
+21.6
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 255,
+"ueberhang": 113,
+"hoehe": 5.0,
+"breite": [
+21.6,
+21.6
+]
+},
+{
+"datei": "shin_1",
+"ordner": "1_white_PETG",
+"teil": "Unterschenkel",
+"glied": "unterschenkel",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 99.89,
+"gr": [
+62.4,
+64.3,
+261.7
+],
+"halter": 6,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 144,
+"ueberhang": 8610,
+"hoehe": 62.4,
+"breite": [
+205.9,
+205.5
+]
+},
+{
+"datei": "shin_2",
+"ordner": "1_white_PETG",
+"teil": "Unterschenkel",
+"glied": "unterschenkel",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 1.04,
+"gr": [
+21.6,
+9.5,
+8.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 66,
+"ueberhang": 36,
+"hoehe": 9.5,
+"breite": [
+19.1,
+18.5
+]
+},
+{
+"datei": "shin_3",
+"ordner": "1_white_PETG",
+"teil": "Unterschenkel",
+"glied": "unterschenkel",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 1.04,
+"gr": [
+21.6,
+9.5,
+8.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 66,
+"ueberhang": 36,
+"hoehe": 9.5,
+"breite": [
+19.1,
+18.5
+]
+},
+{
+"datei": "shin_4",
+"ordner": "1_white_PETG",
+"teil": "Unterschenkel",
+"glied": "unterschenkel",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 1.04,
+"gr": [
+21.6,
+9.5,
+8.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 66,
+"ueberhang": 36,
+"hoehe": 9.5,
+"breite": [
+19.1,
+18.5
+]
+},
+{
+"datei": "shin_5",
+"ordner": "1_white_PETG",
+"teil": "Unterschenkel",
+"glied": "unterschenkel",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 1.04,
+"gr": [
+21.6,
+9.5,
+8.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 66,
+"ueberhang": 36,
+"hoehe": 9.5,
+"breite": [
+19.1,
+18.5
+]
+},
+{
+"datei": "ankle_axle_caps_1",
+"ordner": "2_blue_PETG",
+"teil": "Achsen und Kappen Knöchel",
+"glied": "unterschenkel",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.23,
+"gr": [
+13.0,
+1.8,
+13.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 111,
+"ueberhang": 0,
+"hoehe": 1.8,
+"breite": [
+13.0,
+13.0
+]
+},
+{
+"datei": "ankle_axle_caps_2",
+"ordner": "2_blue_PETG",
+"teil": "Achsen und Kappen Knöchel",
+"glied": "unterschenkel",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.23,
+"gr": [
+13.0,
+1.8,
+13.0
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 111,
+"ueberhang": 0,
+"hoehe": 1.8,
+"breite": [
+13.0,
+13.0
+]
+},
+{
+"datei": "foot",
+"ordner": "1_white_PETG",
+"teil": "Fuß",
+"glied": "fuss",
+"farbe": "weiss",
+"seite": "L",
+"stueck": 2,
+"cm3": 47.35,
+"gr": [
+129.4,
+48.6,
+44.5
+],
+"halter": 3,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 0,
+"ueberhang": 1358,
+"hoehe": 48.6,
+"breite": [
+103.0,
+102.0
+]
+},
+{
+"datei": "foot_rope_anchor_1",
+"ordner": "2_blue_PETG",
+"teil": "Seilanker Fuß",
+"glied": "fuss",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.15,
+"gr": [
+6.0,
+6.0,
+5.4
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 18,
+"ueberhang": 0,
+"hoehe": 5.4,
+"breite": [
+6.0,
+6.0
+]
+},
+{
+"datei": "foot_rope_anchor_2",
+"ordner": "2_blue_PETG",
+"teil": "Seilanker Fuß",
+"glied": "fuss",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.15,
+"gr": [
+6.0,
+6.0,
+5.4
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 18,
+"ueberhang": 0,
+"hoehe": 5.4,
+"breite": [
+6.0,
+6.0
+]
+},
+{
+"datei": "foot_rope_anchor_3",
+"ordner": "2_blue_PETG",
+"teil": "Seilanker Fuß",
+"glied": "fuss",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.15,
+"gr": [
+6.0,
+6.0,
+5.4
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 18,
+"ueberhang": 0,
+"hoehe": 5.4,
+"breite": [
+6.0,
+6.0
+]
+},
+{
+"datei": "foot_rope_anchor_4",
+"ordner": "2_blue_PETG",
+"teil": "Seilanker Fuß",
+"glied": "fuss",
+"farbe": "blau",
+"seite": "L",
+"stueck": 2,
+"cm3": 0.15,
+"gr": [
+6.0,
+6.0,
+5.4
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 18,
+"ueberhang": 0,
+"hoehe": 5.4,
+"breite": [
+6.0,
+6.0
+]
+},
+{
+"datei": "sole",
+"ordner": "4_sole_TPU",
+"teil": "Sohle",
+"glied": "fuss",
+"farbe": "TPU",
+"seite": "L",
+"stueck": 2,
+"cm3": 17.8,
+"gr": [
+133.0,
+44.6,
+3.7
+],
+"halter": 0,
+"stifte": 0,
+"dicht": true,
+"passt": true,
+"auflage": 4769,
+"ueberhang": 4,
+"hoehe": 3.7,
+"breite": [
+105.7,
+105.6
+]
+}
+]

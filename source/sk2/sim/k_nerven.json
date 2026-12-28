@@ -1,0 +1,69 @@
+{
+ "hz": 500,
+ "max_je_leitung": 4,
+ "platinen": [
+  {
+   "name": "Hals und Kopf",
+   "can": [],
+   "last": [],
+   "servos": 3
+  },
+  {
+   "name": "Linker Arm",
+   "can": [
+    4
+   ],
+   "last": [
+    0.64
+   ],
+   "servos": 8
+  },
+  {
+   "name": "Rechter Arm",
+   "can": [
+    4
+   ],
+   "last": [
+    0.64
+   ],
+   "servos": 8
+  },
+  {
+   "name": "Rumpf und Lagesensor",
+   "can": [
+    1
+   ],
+   "last": [
+    0.16
+   ],
+   "servos": 0
+  },
+  {
+   "name": "Linkes Bein und Taille",
+   "can": [
+    3,
+    4
+   ],
+   "last": [
+    0.48,
+    0.64
+   ],
+   "servos": 0
+  },
+  {
+   "name": "Rechtes Bein",
+   "can": [
+    2,
+    4
+   ],
+   "last": [
+    0.32,
+    0.64
+   ],
+   "servos": 0
+  }
+ ],
+ "servo_last": 0.32,
+ "mark_last": 0.576,
+ "mark_alle_500": 0.96
+}

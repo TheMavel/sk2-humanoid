@@ -1,0 +1,1 @@
+{"shots": [{"name": "cover_ganz", "pose": "gruss", "res": [2000, 1500], "target": [0, 0.0, 867.0], "dir": [1, 0.32, 0.07], "dist": 5.95, "lens": 85, "light": 1.9, "samples": 96}, {"name": "cover_hoch", "pose": "gruss", "res": [1200, 1600], "target": [0, -51.0, 867.0], "dir": [1, 0.32, 0.07], "dist": 5.5, "lens": 85, "light": 1.9, "samples": 96}]}

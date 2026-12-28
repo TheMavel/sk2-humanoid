@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SK-2 humanoid robot skeleton: interactive 3D model</title>
+<meta name="description" content="Turn, take apart and move the SK-2 and SK-2 Mini humanoid robot skeletons in your browser. All motions come from the physics simulation. Not printed yet.">
+<style>
+:root { --bg: #2c343c; --ink: #eef1f4; --dim: #b4c0ca; --blue: #688197; --line: #4b5862; --hot: #ff7a3c }
+* { box-sizing: border-box }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.45 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif }
+body { overflow: hidden }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none }
+header { position: fixed; left: 20px; top: 16px; max-width: 360px; pointer-events: none }
+header * { pointer-events: auto }
+h1 { margin: 0 0 6px; font-size: 26px; font-weight: 700; line-height: 1.1 }
+header p { margin: 0 0 8px; color: var(--dim) }
+header a { color: #a9cbe6 }
+.warn { color: #ffd2b8 }
+button, select { font: inherit; color: var(--ink); background: #36414a; border: 1px solid var(--line); border-radius: 6px; padding: 7px 12px; min-height: 36px; cursor: pointer }
+button:hover { background: #40505c }
+button[aria-pressed=true] { background: var(--blue); border-color: #8aa3b8 }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid #a9cbe6; outline-offset: 2px }
+#robots { display: flex; gap: 6px; margin: 10px 0 }
+#side { position: fixed; right: 20px; top: 16px; width: 230px; background: #252c33e0; border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px }
+#side label { display: flex; align-items: center; gap: 8px; min-height: 28px }
+#side label.r { display: block; margin-bottom: 8px }
+#side input[type=range] { width: 100%; accent-color: #8fb0cb; display: block }
+#side input[type=checkbox] { accent-color: #8fb0cb; width: 17px; height: 17px }
+#bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 26px 20px 16px; background: linear-gradient(#2c343c00, #2c343ce6 34px) }
+#moves { display: flex; flex-wrap: wrap; gap: 6px }
+#play { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; max-width: 640px }
+#play input { flex: 1; min-width: 60px; accent-color: #8fb0cb }
+#info { margin: 0 0 8px; color: var(--dim); max-width: 640px; min-height: 22px }
+#info b { color: var(--ink) }
+.key { font-size: 13px; color: var(--dim); margin: 8px 0 0 }
+.key i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px }
+#load { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #252c33; border: 1px solid var(--line); border-radius: 8px; padding: 12px 18px }
+[hidden] { display: none !important }
+@media (max-width: 760px) {
+  header { left: 14px; right: 14px; top: 12px; max-width: none } h1 { font-size: 21px } header p { font-size: 13px; margin-bottom: 4px } .long { display: none }
+  #side { top: auto; right: 14px; left: 14px; bottom: 176px; width: auto; padding: 8px 12px } #side .key { display: none } #boxes { display: flex; flex-wrap: wrap; gap: 0 12px }
+  #bar { padding: 22px 14px 10px } #moves { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px } #moves button { white-space: nowrap }
+  #side .r.cut { display: none }
+}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="3D model of the robot, drag to turn"></canvas>
+<header>
+<h1 id="title">SK-2 Mini</h1>
+<p id="sub"></p>
+<p class="warn">Designed and simulated. Not printed yet.</p>
+<div id="robots"><button type="button" data-r="sk2-mini">SK-2 Mini, 90 cm</button><button type="button" data-r="sk2">SK-2, 1.70 m</button></div>
+<p class="long">Drag to turn, scroll to zoom. <a href="https://github.com/TheMavel/sk2-humanoid">Files, parts list and build notes on GitHub</a></p>
+</header>
+<div id="side">
+<label class="r">Take apart<input type="range" id="ex" min="0" max="100" value="0"></label>
+<label class="r cut">Cut open<input type="range" id="cut" min="0" max="100" value="0"></label>
+<div id="boxes"></div>
+<p class="key">Motor load while moving:<br><i style="background:#3f9fe8"></i>within continuous limit<br><i style="background:#ff6a2c"></i>short peaks only</p>
+</div>
+<div id="bar">
+<p id="info"></p>
+<div id="play"><button type="button" id="pp">Pause</button><input type="range" id="t" min="0" max="1000" value="0" aria-label="Time"><select id="speed" aria-label="Speed"><option value="1">Normal</option><option value=".5">Half</option><option value=".2">Slow</option></select></div>
+<div id="moves"></div>
+</div>
+<div id="load">Loading model …</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/environments/RoomEnvironment.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
