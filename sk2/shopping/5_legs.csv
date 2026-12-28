@@ -1,0 +1,6 @@
+﻿Item;Quantity;Total EUR;Note
+RobStride 02 motor;6;1008;Per side: hip roll, hip pitch, knee
+RobStride 00 motor;6;870;Per side: hip yaw, calf 1, calf 2
+Filament;1;78;PETG with supports, a little TPU for the soles
+Shafts, pulleys, ropes, cables, foot sensors, test stand;1;616;Estimate for both legs and the first test stand
+TOTAL;;2572;Both legs. One side is about half

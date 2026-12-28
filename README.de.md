@@ -1,11 +1,13 @@
 # SK-2: humanoides Roboterskelett zum Drucken, mit Seilen als Sehnen
 
-![SK-2 mit 1,70 m neben SK-2 Mini mit 90 cm, beide gerendert](media/sk2/03_size_comparison.jpg)
+![SK-2 und SK-2 Mini tanzen nebeneinander in der Simulation](media/hero.gif)
 
 > [!WARNING]
 > **Noch nicht gedruckt.** Ich habe keinen der beiden Roboter gedruckt oder gebaut. Alle Bilder und Videos sind gerendert, alle Zahlen gerechnet oder simuliert. Das hier ist ein Datensatz zum Weiterbauen, kein fertiger Bausatz. Rechne damit, dass du Teile ändern musst.
 
 **[3D-Modell im Browser öffnen](https://themavel.github.io/sk2-humanoid/)**: drehen, zerlegen, aufschneiden und alle simulierten Bewegungen abspielen.
+
+**[Bauanleitung mit Einkaufsliste](https://themavel.github.io/sk2-humanoid/build.html)** (Englisch): je Körperteil, was du kaufst, druckst und in welcher Reihenfolge du baust.
 
 | | [SK-2 Mini](sk2-mini/) | [SK-2](sk2/) |
 |---|---|---|
@@ -33,7 +35,7 @@ Nimm die Daten, druck sie, mach sie kaputt, reparier sie, mach sie besser.
 
 ## Was hier liegt
 
-- `sk2-mini/` und `sk2/`: STL nach Farbe in Drucklage, Bambu-Projekt mit allen Platten, URDF für die eigene Simulation, Einkaufsliste und Druckliste
+- `sk2-mini/` und `sk2/`: Bambu-Projekte für den ganzen Roboter und je Körperteil, STL in Drucklage, Einkaufslisten je Körperteil, URDF für die eigene Simulation
 - `docs/`: [Bauen](docs/building.md), [Konstruktion](docs/design.md), [Simulation](docs/simulation.md) auf Englisch
 - `source/`: Python-Quellcode von CAD und Simulation, Kommentare auf Deutsch
 

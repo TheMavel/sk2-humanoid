@@ -1,0 +1,8 @@
+﻿Item;Quantity;Total EUR;Note
+RobStride EduLite 05 motor;2;168;waist yaw, waist pitch
+Node board pelvis;1;25;No circuit diagram yet
+Shafts, rope drums and screws;1;11;Screw lengths are not defined yet
+Steel wire rope and elastic cord;1;3;Rope 1.2 mm in legs and trunk, 0.8 to 1.2 mm in arms and hands
+Cables and connectors;1;7;XT30(2+2) and XT60
+Filament;1;12;PETG with supports
+TOTAL;;226;Torso and pelvis

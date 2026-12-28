@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build guide: SK-2 humanoid robot, part by part</title>
+<meta name="description" content="Shopping list, print list and build order for every body part of the SK-2 and SK-2 Mini humanoid robot skeletons. Not built yet.">
+<style>
+:root { --bg: #2c343c; --card: #252c33; --ink: #eef1f4; --dim: #b4c0ca; --blue: #688197; --line: #4b5862; --link: #a9cbe6 }
+* { box-sizing: border-box }
+html { scroll-behavior: smooth; scroll-padding-top: 70px }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif }
+a { color: var(--link) }
+.w { max-width: 1120px; margin: 0 auto; padding: 0 22px }
+header { padding: 44px 0 20px }
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 12px }
+h2 { font-size: 30px; line-height: 1.2; margin: 0 0 10px }
+h3 { font-size: 18px; margin: 26px 0 8px }
+header p { max-width: 68ch; margin: 0 0 12px }
+.warn { color: #ffd2b8 }
+nav { position: sticky; top: 0; z-index: 2; background: #2c343cf2; border-block: 1px solid var(--line) }
+nav .w { display: flex; gap: 8px; align-items: center; padding-block: 10px; overflow-x: auto; white-space: nowrap }
+nav a { text-decoration: none; padding: 6px 10px; border-radius: 6px }
+nav a:hover { background: #3b4752 }
+button { font: inherit; font-size: 16px; color: var(--ink); background: #36414a; border: 1px solid var(--line); border-radius: 6px; padding: 7px 14px; min-height: 40px; cursor: pointer }
+button[aria-pressed=true] { background: var(--blue); border-color: #8aa3b8 }
+button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 2px }
+nav span { flex: 1 }
+section.g { display: grid; grid-template-columns: minmax(260px, 400px) 1fr; gap: 34px; padding: 44px 0; border-bottom: 1px solid var(--line) }
+section.g img { width: 100%; border-radius: 10px; display: block }
+.facts { color: var(--dim); margin: 0 0 12px }
+.facts b { color: var(--ink) }
+table { border-collapse: collapse; width: 100%; font-size: 16px }
+th { text-align: left; font-weight: 600; color: var(--dim); font-size: 14px }
+td, th { padding: 7px 10px 7px 0; border-bottom: 1px solid #3d4852; vertical-align: top }
+td small { color: var(--dim); display: block; font-size: 14px }
+.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums }
+tr.sum td { font-weight: 700; border-bottom: 0 }
+label.c { display: flex; gap: 10px; align-items: flex-start; cursor: pointer }
+input[type=checkbox] { width: 18px; height: 18px; margin: 4px 0 0; accent-color: #8fb0cb; flex: none }
+tr.done td { color: #8b98a3 } tr.done label { text-decoration: line-through }
+ol { padding-left: 22px; margin: 0 } li { margin-bottom: 6px }
+details { margin-top: 18px } summary { cursor: pointer; color: var(--link) }
+details table { font-size: 14px; margin-top: 8px } code { font: 14px Consolas, monospace }
+.scroll { overflow-x: auto }
+.over { padding: 30px 0 } .over table { max-width: 720px }
+footer { padding: 34px 0 60px; color: var(--dim) }
+@media (max-width: 820px) { section.g { grid-template-columns: 1fr; gap: 18px } section.g > div:first-child { max-width: 420px } }
+@media print { nav, button { display: none } body { background: #fff; color: #000 } section.g { break-inside: avoid } }
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>Build it part by part</h1>
+<p>Pick a robot and a body part. Each part has its own shopping list, its own print files and an order to work in. You can start with a single hand.</p>
+<p class="warn">Nobody has built these robots yet, me included. The order comes from the design, not from experience. Screw holes, rope tensioners, circuit diagrams and firmware are missing.</p>
+<p><a href="./">3D model</a> · <a href="https://github.com/TheMavel/sk2-humanoid">All files on GitHub</a></p>
+</div></header>
+<nav><div class="w"><button type="button" data-r="sk2-mini">SK-2 Mini</button><button type="button" data-r="sk2">SK-2</button><span></span><i id="links" style="font-style:normal"></i></div></nav>
+<main class="w" id="main"></main>
+<footer><div class="w">
+<p>Only motor prices come from price lists, everything else is estimated. Spare parts, shipping and tools are not included. Check marks stay in this browser.</p>
+<p>Safety: the batteries have 43 V and the leg motors can break fingers. Use a fuse and an emergency stop, keep hands away from the ropes, and hang the robot on a safety rope before you switch it on. You build at your own risk.</p>
+</div></footer>
+<script>
+const GH = 'https://github.com/TheMavel/sk2-humanoid/blob/main/', RAW = 'https://github.com/TheMavel/sk2-humanoid/raw/main/', ORDER = ['hands', 'arms', 'legs', 'torso', 'head', 'power'];
+const TEXT = {
+  hands: { mini: 'One servo in the forearm closes the whole hand. Three small rockers in the palm spread the pull over the fingers, and an elastic cord opens the hand again.', big: 'Four fingers and a thumb. The servos sit in the forearm and pull ropes through PTFE tubes.',
+    steps: ['Print one finger first. Push a shaft through and check that it moves without force.', 'Print the palm and the other fingers, then join them with the shafts.', 'MINI:Hook up the three rockers, the rope and the elastic cord.|BIG:Push the PTFE tubes through palm and forearm and thread the finger ropes.', 'MINI:Pull the rope by hand. All fingers have to close and open again.|BIG:Pull each rope by hand. The finger has to close and open again.', 'MINI:Add the servo last. It sits in the forearm, so you need that part from the arm list as well.|BIG:Add the servos last. They sit in the forearm, so you need that part from the arm list as well.'] },
+  arms: { mini: 'The servos sit directly in the joints. Only the elbow has a rope loop.', big: 'The shoulder motors sit in the chest. The rope for lifting the arm sideways runs through the hollow shoulder axle. A steel spring carries part of the weight.',
+    steps: ['Fit the bearings into the shoulder parts first. If they are tight, sand the seat instead of hammering.', 'Join upper arm, elbow part and forearm with their shafts, without motors.', 'Put in the elbow rope and check that it does not rub on the bone.', 'Add the motors one joint at a time and test each one with a low current limit.', 'Leave the cable loops long enough for the full range of the shoulder.'] },
+  legs: { mini: 'All four leg motors sit in the thigh. Two crossed ropes move the whole foot, so the shin stays light.', big: 'Hip pitch, knee and both calf motors sit in the thigh. Thighs and shins are cut in two for the 256 mm bed and joined with 4 mm steel pins and glue.',
+    steps: ['BIG:Glue one spare shin and load it until it breaks. The strength of this joint is not calculated.|MINI:Print the shin first. At 26 cm it only fits the bed diagonally.', 'Join thigh, shin and foot with shafts and bearings, without motors.', 'Put in the knee rope, then the two crossed calf ropes. Pull them by hand and look for spots that rub.', 'Clamp the leg to a frame. Power it from a lab supply with a current limit, not from the battery.', 'Add the motors one joint at a time.'] },
+  torso: { mini: 'The rib cage holds battery and computer and carries both arms. Two motors turn and bend the waist.', big: 'The rib cage holds battery, computer and shoulder motors. Four vertebrae carry circuit boards. Two motors turn and bend the waist.',
+    steps: ['Print the pelvis and the waist joint and fit both waist motors.', 'BIG:Join the two halves of the rib cage with pins and glue.|MINI:Print the rib cage. The small loose parts are cable clips and mounts.', 'Connect rib cage and pelvis and put in the waist rope.', 'Mount the legs while the pelvis hangs on a safety rope.'] },
+  head: { mini: 'Two servos turn and tilt the head. The eyes hold two camera modules.', big: 'Three servos in the chest hold the head on three ropes. The eyes hold two camera modules.',
+    steps: ['MINI:The skull is a good first print. There is also a desk version without a servo in the folder "skull".|BIG:Print the skull with tree supports and break them out through the opening at the bottom.', 'Fit the camera modules before you close the skull.', 'Mount the neck and check that no cable gets pinched when the head turns.'] },
+  power: { mini: 'Battery, computer and power distribution. You need this for the whole robot, not for a single part on the bench.', big: 'Battery, computer and power distribution. You need this for the whole robot, not for a single part on the bench.',
+    steps: ['Work with a lab supply until every joint runs.', 'Wire the main fuse and the emergency stop before anything else.', 'Buy a finished battery pack if you have never built one.', 'Connect the battery only when the robot hangs on a safety rope.'] },
+};
+const $ = i => document.getElementById(i), store = k => 'sk2-build-' + k, on = k => { try { return localStorage.getItem(store(k)) === '1'; } catch { return false; } }, set = (k, v) => { try { v ? localStorage.setItem(store(k), '1') : localStorage.removeItem(store(k)); } catch {} };
+const eur = x => x.toLocaleString('en-GB') + ' €', kg = x => x < 1 ? Math.round(x * 1000) + ' g' : x.toFixed(1) + ' kg', DIR = { white: '1_white_PETG', blue: '2_blue_PETG', black: '3_black_PETG', TPU: '4_sole_TPU' };
+const data = {}; let cur = null;
+async function show(r) {
+  for (const b of document.querySelectorAll('nav button')) b.setAttribute('aria-pressed', b.dataset.r === r);
+  try { data[r] ??= await fetch(`data/${r}.parts.json`).then(x => { if (!x.ok) throw Error(x.status); return x.json(); }); } catch (e) { $('main').textContent = 'The lists could not be loaded (' + e.message + ').'; return; }
+  const D = data[r], mini = r === 'sk2-mini', pick = s => { const m = Object.fromEntries(s.split('|').map(q => q.split(/:(.*)/s).slice(0, 2))); return /^(MINI|BIG):/.test(s) ? m[mini ? 'MINI' : 'BIG'] : s; }; cur = r;
+  $('links').innerHTML = ORDER.map(g => `<a href="#${g}">${D.groups[g].title.replace(/^Both (.)/, (m, c) => c.toUpperCase())}</a>`).join('');
+  $('main').innerHTML = `<div class="over"><h2>${D.name}: what each part costs</h2><div class="scroll"><table><thead><tr><th>Part</th><th class="num">Motors</th><th class="num">Printed parts</th><th class="num">Weight</th><th class="num">Price</th></tr></thead><tbody>${ORDER.map(g => { const q = D.groups[g]; return `<tr><td><a href="#${g}">${q.title}</a></td><td class="num">${q.motors || ''}</td><td class="num">${q.n || ''}</td><td class="num">${q.n ? kg(q.kg) : ''}</td><td class="num">${eur(q.eur)}</td></tr>`; }).join('')}<tr class="sum"><td>Whole robot</td><td class="num">${ORDER.reduce((a, g) => a + D.groups[g].motors, 0)}</td><td class="num">${ORDER.reduce((a, g) => a + D.groups[g].n, 0)}</td><td></td><td class="num">${eur(D.total)}</td></tr></tbody></table></div></div>` +
+    ORDER.map(g => { const q = D.groups[g], T = TEXT[g], both = /^Both/.test(q.title), f = `${r}/bambu/${mini ? 'SK2-Mini' : 'SK2'}_${g}.3mf`;
+      return `<section class="g" id="${g}"><div>${g === 'power' ? '' : `<img src="img/${r}_${g.replace(/s$/, '')}.jpg" alt="${q.title} of ${D.name}, render" loading="lazy">`}</div><div><h2>${q.title}</h2><p>${mini ? T.mini : T.big}</p><p class="facts"><b>${eur(q.eur)}</b>${both ? ' for both sides, about ' + eur(Math.round(q.eur / 2)) + ' for one' : ''}${q.n ? `. ${q.n} printed parts, ${kg(q.kg)}` : ''}${q.motors ? `, ${q.motors} motors` : ''}.</p>
+<h3>Buy</h3><div class="scroll"><table><tbody>${q.buy.map((e, i) => { const k = `${r}-${g}-${i}`; return `<tr class="${on(k) ? 'done' : ''}"><td><label class="c"><input type="checkbox" data-k="${k}"${on(k) ? ' checked' : ''}><span>${e.item}<small>${e.note}</small></span></label></td><td class="num">${e.n > 1 ? e.n + ' ×' : ''}</td><td class="num">${eur(e.eur)}</td></tr>`; }).join('')}<tr class="sum"><td>Total</td><td></td><td class="num">${eur(q.eur)}</td></tr></tbody></table></div>
+<h3>Work order</h3><ol>${T.steps.map(s => `<li>${pick(s)}</li>`).join('')}</ol>
+${q.n ? `<h3>Print</h3><p><a href="${RAW}${f}">Bambu Studio project for this part</a>${both ? '. Left and right side are on separate plates' : ''}${g === 'legs' ? '. The TPU soles are only in the STL folder' : ''}. PETG, 0.2 mm, 4 walls, 100 % infill, tree supports.</p><details><summary>All ${q.n} printed parts</summary><div class="scroll"><table><thead><tr><th>File</th><th>Colour</th><th class="num">Pieces</th><th class="num">Size in mm</th><th class="num">Each</th></tr></thead><tbody>${q.parts.map(p => `<tr><td><code>${p.f}</code></td><td>${p.c}</td><td class="num">${p.n}</td><td class="num">${p.s.map(Math.round).join(' × ')}</td><td class="num">${p.g} g</td></tr>`).join('')}</tbody></table></div></details>` : ''}</div></section>`; }).join('');
+}
+document.querySelector('nav').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.r !== cur) { show(b.dataset.r); try { history.replaceState(null, '', '?robot=' + b.dataset.r); } catch {} } });
+$('main').addEventListener('change', e => { const k = e.target.dataset.k; if (k) { set(k, e.target.checked); e.target.closest('tr').classList.toggle('done', e.target.checked); } });
+show(new URLSearchParams(location.search).get('robot') === 'sk2' ? 'sk2' : 'sk2-mini').then(() => { if (location.hash) document.querySelector(location.hash)?.scrollIntoView(); });
+</script>
+</body>
+</html>

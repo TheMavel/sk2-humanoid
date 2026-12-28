@@ -1,0 +1,9 @@
+﻿Item;Quantity;Total EUR;Note
+RobStride EduLite 05 motor;12;1008;Per side: hip yaw, hip roll, hip pitch, knee, calf 1, calf 2
+Node board leg;2;16;No circuit diagram yet
+Foot sensors;2;22;One set per foot
+Shafts, rope drums and screws;1;79;Screw lengths are not defined yet
+Steel wire rope and elastic cord;1;31;Rope 1.2 mm in legs and trunk, 0.8 to 1.2 mm in arms and hands
+Cables and connectors;1;36;XT30(2+2) and XT60
+Filament;1;28;PETG with supports, a little TPU for the soles
+TOTAL;;1220;Both legs. One side is about half

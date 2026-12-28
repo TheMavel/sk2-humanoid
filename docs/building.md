@@ -14,7 +14,7 @@
 
 The STL files are already in print position. Folders: `1_white_PETG`, `2_blue_PETG`, `3_black_PETG` and one for the TPU soles. The colours are only for looks. `_L` and `_R` mean left and right. `print_list.csv` names the plate, size and weight of every part.
 
-The file `bambu/*_all_plates.3mf` holds all PETG plates for a Bambu Lab P2S, without G-code. The soles are not in it. Other printers: import the STL files.
+The files in `bambu/` hold the PETG plates for a Bambu Lab P2S, without G-code: one project for the whole robot and one per body part. The soles are not in them. Other printers: import the STL files.
 
 The slicer reports small overhangs without support on the skull and shins of the Mini, and on the skull, both palms and one black neck part of SK-2. Look at them in the preview first.
 
@@ -42,7 +42,7 @@ Rib cage, thighs and shins of SK-2 are longer than the bed. They are cut into tw
 
 ## Shopping
 
-See `BOM.csv` of each robot. Only the motor prices come from price lists. Everything else is estimated.
+See the folder `shopping/` of each robot for lists by body part, and `BOM.csv` for the whole robot. The [build guide](https://themavel.github.io/sk2-humanoid/build.html) shows both with check boxes. Only the motor prices come from price lists. Everything else is estimated.
 
 Buy one motor of each type first and measure it. Screw patterns and connector positions of the RobStride motors come from data sheets, and the connector of the RobStride 02 was copied from the RobStride 00.
 

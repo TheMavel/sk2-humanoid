@@ -1,95 +1,149 @@
-# SK-2: 3D-printable, rope-driven humanoid robot skeleton
+<h1 align="center">SK-2</h1>
+<p align="center"><b>3D-printable humanoid robot skeletons, moved by motors and ropes</b><br>SK-2 is 1.70 m tall, SK-2 Mini is 90 cm. All files are free.</p>
 
-![SK-2 at 1.70 m next to SK-2 Mini at 90 cm, both rendered](media/sk2/03_size_comparison.jpg)
+<p align="center"><img src="media/hero.gif" width="900" alt="SK-2 and SK-2 Mini dancing next to each other in the simulation"></p>
 
-> [!WARNING]
-> **Not printed yet.** I have not printed or built either robot. Every picture and video here is a render, and every number is calculated or simulated. Treat this as design data to build on, not as a finished kit. Expect parts that need changes.
+<p align="center">
+<a href="https://themavel.github.io/sk2-humanoid/"><b>3D model in your browser</b></a> &nbsp;·&nbsp;
+<a href="https://themavel.github.io/sk2-humanoid/build.html"><b>Build guide and shopping list</b></a> &nbsp;·&nbsp;
+<a href="../../releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
+<a href="README.de.md">Deutsch</a>
+</p>
 
-Two humanoid robot skeletons with printed bones, steel ropes as tendons and motors close to the body. Everything you need to start is here: STL files, Bambu Studio projects, a robot description for your own simulation, parts lists and the source code of the CAD and the simulation.
+> [!IMPORTANT]
+> **Not printed yet. That is the challenge.** I designed and simulated both robots, but I have not built either of them. Every picture here is a render, and every number is calculated. Expect parts that need changes. If you print something, [please show me](../../issues/new?template=build_report.yml).
 
-**[Open the interactive 3D model](https://themavel.github.io/sk2-humanoid/)**: turn it, take it apart, cut it open and play all simulated motions in your browser.
+## The two robots
 
-**Deutsch:** [README.de.md](README.de.md)
-
-| | [SK-2 Mini](sk2-mini/) | [SK-2](sk2/) |
-|---|---|---|
-| | ![SK-2 Mini](media/sk2-mini/01_cover.jpg) | ![SK-2](media/sk2/01_cover.jpg) |
-| Height | 90 cm | 1.70 m |
-| Weight (calculated) | 8.1 kg | 22.6 kg |
-| Motors | 28: 14 RobStride EduLite 05, 14 Feetech ST3215 | 41: 7 RobStride 02, 15 RobStride 00, 19 Feetech ST3215 |
-| Printed parts | 147 | 167 |
-| Printing (slicer estimate) | 10 plates, about 100 h, 2.3 kg PETG | 23 plates, about 310 h, 9.5 kg PETG |
-| Parts list | about 2,500 € | about 6,050 € |
-| Walking speed (simulated) | 0.49 m/s | 0.75 m/s |
-| Walking time per charge (calculated) | 1.1 h | 1.8 h |
-
-All parts fit a 256 × 256 mm bed. The parts lists do not include spare parts, shipping for every small order or tools. For the Mini I expect 3,000 to 3,300 € in total.
-
-![SK-2 Mini walking in the simulation](media/sk2-mini/SK2-Mini_walking.gif)
-
-## The challenge
-
-Take the data, print it, break it, fix it, make it better.
-
-| Level | What you do |
+| <img src="media/sk2-mini/01_cover.jpg" width="420" alt="SK-2 Mini, render"> | <img src="media/sk2/01_cover.jpg" width="420" alt="SK-2, render"> |
 |---|---|
-| 1 | Print one part. The [Mini skull](sk2-mini/skull/) is a good start: about 9 hours, 180 g, no screws |
-| 2 | Build one leg or arm without motors and move it by pulling the ropes |
-| 3 | Put motors into one leg or arm |
-| 4 | Make the whole robot stand |
-| 5 | Make it walk |
+| **[SK-2 Mini](sk2-mini/)** | **[SK-2](sk2/)** |
+| 90 cm, 8.1 kg | 1.70 m, 22.6 kg |
+| 28 motors | 41 motors |
+| 147 printed parts, about 100 h | 167 printed parts, about 310 h |
+| about 2,500 € in parts | about 6,050 € in parts |
+| walks at 0.49 m/s, 1.1 h per charge | walks at 0.75 m/s, 1.8 h per charge |
 
-**Did you print something? [Show it here](../../issues/new?template=build_report.yml).** I would really like to see it, even if it failed. Failed prints help the most.
+Weight, speed and battery life are calculated. Print times are slicer estimates for a Bambu Lab P2S. Everything fits a 256 mm bed.
 
-## What is special about it
+## What they can do in the simulation
 
-- **Closed rope loops.** One motor pulls a joint in both directions. That halves the number of motors compared to one motor per muscle.
-- **Heavy parts sit near the hips.** The knee and calf motors are in the thigh. Two crossed ropes move the whole foot, so the shin stays light.
-- **Grown bones.** Topology optimisation keeps material only where force flows.
-- **A spine that carries the electronics.** In SK-2 four circuit boards sit in the vertebrae, like a nerve cord.
-- **Every cable is routed in the model**, including the loops across moving joints.
+**SK-2 Mini**
+
+| Walking | Climbing steps | Lifting a box | Kicking a ball |
+|:-:|:-:|:-:|:-:|
+| ![Walking](media/sk2-mini/motion_walking.gif) | ![Climbing steps](media/sk2-mini/motion_steps.gif) | ![Lifting a box](media/sk2-mini/motion_lifting.gif) | ![Kicking a ball](media/sk2-mini/motion_kicking.gif) |
+
+**SK-2**
+
+| Walking | Climbing steps | Lifting a box | Boxing |
+|:-:|:-:|:-:|:-:|
+| ![Walking](media/sk2/motion_walking.gif) | ![Climbing steps](media/sk2/motion_steps.gif) | ![Lifting a box](media/sk2/motion_lifting.gif) | ![Boxing](media/sk2/motion_boxing.gif) |
+
+They also sit down, squat, wave, jump, balance on one leg and turn around. [Play all motions in the 3D viewer](https://themavel.github.io/sk2-humanoid/). The motions are scripted. The robot keeps its balance by itself, but it does not see stairs or boxes. [Numbers and limits](docs/simulation.md)
+
+## Part by part
+
+You do not have to build a whole robot. Every body part has its own print project and shopping list.
+
+### Head
+
+| <img src="docs/img/sk2-mini_head.jpg" width="400" alt="Head of SK-2 Mini, render"> | <img src="docs/img/sk2_head.jpg" width="400" alt="Head of SK-2, render"> |
+|---|---|
+| **Mini:** two servos turn and tilt the head | **SK-2:** three servos in the chest hold the head on three ropes |
+| 12 parts, 2 motors, 101 €<br>[Print project](sk2-mini/bambu/SK2-Mini_head.3mf) · [Shopping list](sk2-mini/shopping/1_head.csv) | 11 parts, 3 motors, 146 €<br>[Print project](sk2/bambu/SK2_head.3mf) · [Shopping list](sk2/shopping/1_head.csv) |
+
+The eyes hold two camera modules. The Mini skull also exists as a [desk model](sk2-mini/skull/): about 9 hours, 180 g, no screws. That is the easiest way to start.
+
+### Hands
+
+| <img src="docs/img/sk2-mini_hand.jpg" width="400" alt="Hand of SK-2 Mini, render"> | <img src="docs/img/sk2_hand.jpg" width="400" alt="Hand of SK-2, render"> |
+|---|---|
+| **Mini:** three fingers and a thumb. One servo closes the whole hand | **SK-2:** four fingers and a thumb. Seven servos in the forearm pull the ropes |
+| 36 parts, 2 motors, 63 € for both hands<br>[Print project](sk2-mini/bambu/SK2-Mini_hands.3mf) · [Shopping list](sk2-mini/shopping/4_hands.csv) | 60 parts, 14 motors, 515 € for both hands<br>[Print project](sk2/bambu/SK2_hands.3mf) · [Shopping list](sk2/shopping/4_hands.csv) |
+
+### Arms
+
+| <img src="docs/img/sk2-mini_arm.jpg" width="400" alt="Arm of SK-2 Mini, render"> | <img src="docs/img/sk2_arm.jpg" width="400" alt="Arm of SK-2, render"> |
+|---|---|
+| **Mini:** the servos sit directly in the joints | **SK-2:** the shoulder motors sit in the chest, and a rope runs through the hollow shoulder axle |
+| 28 parts, 10 motors, 354 € for both arms<br>[Print project](sk2-mini/bambu/SK2-Mini_arms.3mf) · [Shopping list](sk2-mini/shopping/3_arms.csv) | 34 parts, 10 motors, 1,689 € for both arms<br>[Print project](sk2/bambu/SK2_arms.3mf) · [Shopping list](sk2/shopping/3_arms.csv) |
+
+### Torso
+
+| <img src="docs/img/sk2-mini_torso.jpg" width="400" alt="Torso of SK-2 Mini, render"> | <img src="docs/img/sk2_torso.jpg" width="400" alt="Torso of SK-2, render"> |
+|---|---|
+| **Mini:** the ribs protect battery and computer | **SK-2:** four vertebrae carry circuit boards, like a nerve cord |
+| 17 parts, 2 motors, 226 €<br>[Print project](sk2-mini/bambu/SK2-Mini_torso.3mf) · [Shopping list](sk2-mini/shopping/2_torso.csv) | 12 parts, 2 motors, 526 €<br>[Print project](sk2/bambu/SK2_torso.3mf) · [Shopping list](sk2/shopping/2_torso.csv) |
+
+### Legs
+
+| <img src="docs/img/sk2-mini_leg.jpg" width="400" alt="Leg of SK-2 Mini, render"> | <img src="docs/img/sk2_leg.jpg" width="400" alt="Leg of SK-2, render"> |
+|---|---|
+| **Mini:** all four leg motors sit in the thigh | **SK-2:** hip pitch, knee and calf motors sit in the thigh |
+| 54 parts, 12 motors, 1,220 € for both legs<br>[Print project](sk2-mini/bambu/SK2-Mini_legs.3mf) · [Shopping list](sk2-mini/shopping/5_legs.csv) | 50 parts, 12 motors, 2,572 € for both legs<br>[Print project](sk2/bambu/SK2_legs.3mf) · [Shopping list](sk2/shopping/5_legs.csv) |
+
+Two crossed ropes move the whole foot. That keeps the shin light.
+
+## Shopping list by body part
+
+| | SK-2 Mini | SK-2 |
+|---|--:|--:|
+| Head and neck | [101 €](sk2-mini/shopping/1_head.csv) | [146 €](sk2/shopping/1_head.csv) |
+| Torso and pelvis | [226 €](sk2-mini/shopping/2_torso.csv) | [526 €](sk2/shopping/2_torso.csv) |
+| Both arms | [354 €](sk2-mini/shopping/3_arms.csv) | [1,689 €](sk2/shopping/3_arms.csv) |
+| Both hands | [63 €](sk2-mini/shopping/4_hands.csv) | [515 €](sk2/shopping/4_hands.csv) |
+| Both legs | [1,220 €](sk2-mini/shopping/5_legs.csv) | [2,572 €](sk2/shopping/5_legs.csv) |
+| Battery, computer, power distribution | [510 €](sk2-mini/shopping/6_power_and_computer.csv) | [602 €](sk2/shopping/6_power_and_computer.csv) |
+| **Whole robot** | **[2,474 €](sk2-mini/BOM.csv)** | **[6,050 €](sk2/BOM.csv)** |
+
+Arms, hands and legs are priced as pairs. One side costs about half. Only motor prices come from price lists, the rest is estimated. Spare parts, shipping and tools come on top. For the whole Mini I expect 3,000 to 3,300 €.
+
+## How it works
+
+- **Closed rope loops.** One motor pulls a joint in both directions. An earlier version needed 111 motors, this one needs 41.
+- **Heavy parts close to the body.** Light arms and legs need less power to swing.
+- **Grown bones.** A calculation removes material where no force flows. What remains looks like bone.
+- **All cables are planned**, including the loops across moving joints.
+
+![All printed parts of SK-2 Mini](media/sk2-mini/04_all_printed_parts.jpg)
 
 More in [docs/design.md](docs/design.md).
 
-## What works in the simulation
+## The challenge
 
-Both robots walk, climb steps, sit down, lift a box, squat, wave, kick a ball, jump, balance on one leg, box, dance and turn around. They also catch pushes while walking, up to a limit. The numbers and the weak spots are in [docs/simulation.md](docs/simulation.md).
+| Level | What you do |
+|---|---|
+| 1 | Print one part, for example the skull or a finger |
+| 2 | Build a hand, arm or leg without motors and move it by pulling the ropes |
+| 3 | Put the motors in |
+| 4 | Make the whole robot stand |
+| 5 | Make it walk |
 
-They play fixed motions and only keep their balance by themselves. They do not see stairs, chairs or boxes.
+**[Show what you printed](../../issues/new?template=build_report.yml)**, even if it failed. Failed prints help the most.
 
-## What is in here
+This is still open, and here you can help:
+
+- Many pulleys and motor mounts have no screw holes yet
+- Rope tensioners and rope ends are not designed
+- No circuit diagrams and no firmware
+- Real friction, play and layer strength are unknown
+- SK-2: the strength of the split and pinned bones is not calculated
+
+## Files
 
 | Folder | Content |
 |---|---|
-| [`sk2-mini/`](sk2-mini/), [`sk2/`](sk2/) | `stl/` by colour and already in print position, `bambu/` project with all plates, `urdf/` robot description, `BOM.csv`, `print_list.csv` |
-| [`sk2-mini/skull/`](sk2-mini/skull/) | The Mini skull as a desk model |
-| [`docs/`](docs/) | [Building](docs/building.md), [design](docs/design.md), [simulation](docs/simulation.md) and the 3D viewer |
-| [`source/`](source/) | Python source of the CAD and the simulation (comments in German) |
-| [`media/`](media/) | Renders and short animations |
+| [`sk2-mini/`](sk2-mini/), [`sk2/`](sk2/) | `bambu/` print projects, for each body part and for the whole robot. `stl/` single files in print position. `shopping/` lists by body part. `urdf/` robot description for MuJoCo, Isaac Sim, PyBullet or ROS |
+| [`docs/`](docs/) | [Building](docs/building.md), [design](docs/design.md), [simulation](docs/simulation.md), 3D viewer and build guide |
+| [`source/`](source/) | Python source of the CAD and the simulation, comments in German |
 
-ZIP files for download and the trailers are under [Releases](../../releases).
-
-## Start here
-
-- **Print a part:** open `bambu/*_all_plates.3mf` in Bambu Studio, or take single files from `stl/`. PETG, 0.2 mm layers, 4 walls, 100 % infill, tree supports. Read [docs/building.md](docs/building.md) first.
-- **Simulate it:** load `urdf/sk2_mini.urdf` or `urdf/sk2.urdf` in MuJoCo, Isaac Sim, PyBullet or ROS. 22 joints, with masses, inertias and motor limits. Read [docs/simulation.md](docs/simulation.md) for the ankle.
-- **Change the design:** see [source/README.md](source/README.md).
-
-## Where help is needed most
-
-1. **Fasteners.** Many pulleys and motor mounts have no screw holes yet. They need measurements from real motors.
-2. **Rope tensioners and rope ends** are not designed.
-3. **Electronics.** There are no circuit diagrams and no firmware.
-4. **Print tests.** Real friction, play and layer strength are unknown.
-5. **Split bones of SK-2.** Rib cage, thighs and shins are cut in two and pinned. The strength of these joints is not calculated.
-6. **Control.** Getting up from the floor, running and walking downstairs are not simulated.
-
-Open an issue or a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) is short.
+Print settings: PETG, 0.2 mm layers, 4 walls, 100 % infill, tree supports. The skull desk model has its own settings.
 
 ## Safety
 
-Both batteries have 43 V, and the leg motors can crush or break fingers. Use a fuse and an emergency stop. Keep hands away from the ropes, hang the robot on a safety rope before the first power-up and never charge it unattended. If you press the emergency stop, the robot collapses. You build and run it at your own risk.
+Both batteries have 43 V, and the leg motors can crush or break fingers. Use a fuse and an emergency stop. Keep your hands away from the ropes, and hang the robot on a safety rope before the first power-up. If you press the emergency stop, it collapses. You build and run it at your own risk.
 
 ## Licence
 
-[CC BY-NC-SA 4.0](LICENSE.md). Build it, change it and share it. Name TheMavel and link to this page, share your version under the same licence and do not sell it. If you want to use it commercially, ask me first.
+[CC BY-NC-SA 4.0](LICENSE.md). Build it, change it and share it. Name TheMavel with a link to this page, share your version under the same licence and do not sell it. For commercial use, ask me first.
