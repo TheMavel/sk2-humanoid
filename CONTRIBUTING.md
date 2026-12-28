@@ -2,9 +2,9 @@
 
 Thank you for looking into this. You do not need to finish a robot to help.
 
-**Printed a part?** Open a [build report](../../issues/new?template=build_report.yml) with photos. Please also report failed prints.
+**Printed a part?** Open a [build report](https://github.com/TheMavel/sk2-humanoid/issues/new?template=build_report.yml) with photos. Please also report failed prints.
 
-**Found a mistake?** Open a [problem report](../../issues/new?template=problem.yml). Name the robot, the file and what is wrong.
+**Found a mistake?** Open a [problem report](https://github.com/TheMavel/sk2-humanoid/issues/new?template=problem.yml). Name the robot, the file and what is wrong.
 
 **Changed something?** Send a pull request:
 

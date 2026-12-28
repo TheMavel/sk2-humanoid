@@ -31,7 +31,7 @@ Nimm die Daten, druck sie, mach sie kaputt, reparier sie, mach sie besser.
 4. Den ganzen Roboter zum Stehen bringen
 5. Ihn gehen lassen
 
-**Du hast etwas gedruckt? [Zeig es hier](../../issues/new?template=build_report.yml).** Ich würde es sehr gerne sehen, auch wenn es schiefgegangen ist.
+**Du hast etwas gedruckt? [Zeig es hier](https://github.com/TheMavel/sk2-humanoid/issues/new?template=build_report.yml).** Ich würde es sehr gerne sehen, auch wenn es schiefgegangen ist.
 
 ## Was hier liegt
 
@@ -39,7 +39,7 @@ Nimm die Daten, druck sie, mach sie kaputt, reparier sie, mach sie besser.
 - `docs/`: [Bauen](docs/building.md), [Konstruktion](docs/design.md), [Simulation](docs/simulation.md) auf Englisch
 - `source/`: Python-Quellcode von CAD und Simulation, Kommentare auf Deutsch
 
-ZIP-Dateien und Trailer gibt es unter [Releases](../../releases). Die vollständige Beschreibung steht in der [englischen README](README.md).
+ZIP-Dateien und Trailer gibt es unter [Releases](https://github.com/TheMavel/sk2-humanoid/releases). Die vollständige Beschreibung steht in der [englischen README](README.md).
 
 ## Was noch fehlt
 

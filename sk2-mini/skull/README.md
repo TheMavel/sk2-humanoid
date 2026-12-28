@@ -30,4 +30,4 @@ If a part sits loose on your printer, use a drop of glue.
 
 ![Exploded view](../../media/skull/4_exploded.jpg)
 
-Printed it? [Show it here](../../../../issues/new?template=build_report.yml).
+Printed it? [Show it here](https://github.com/TheMavel/sk2-humanoid/issues/new?template=build_report.yml).

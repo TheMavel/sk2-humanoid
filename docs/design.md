@@ -25,7 +25,7 @@ How the two robots work, why they look like this, and what is assumed. All value
 The Mini is drawn from scratch, not scaled down.
 
 - **Motors:** 14 RobStride EduLite 05 (legs, trunk), 14 Feetech ST3215 (arms, hands, neck).
-- All four leg motors sit in the thigh. There is none in the shin.
+- Four of the six motors per leg sit in the thigh, two in the pelvis. There is none in the shin.
 - The arm servos sit directly in the joints. One servo closes the whole hand, three small rockers spread the pull over the fingers, and an elastic cord opens it again.
 - The servos are solid inside, so the arm cable runs outside the shoulder in a loop.
 - **Battery:** 12S1P from 18650 cells, 43 V, 130 Wh, fixed behind the ribs.

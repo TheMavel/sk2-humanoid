@@ -6,12 +6,12 @@
 <p align="center">
 <a href="https://themavel.github.io/sk2-humanoid/"><b>3D model in your browser</b></a> &nbsp;·&nbsp;
 <a href="https://themavel.github.io/sk2-humanoid/build.html"><b>Build guide and shopping list</b></a> &nbsp;·&nbsp;
-<a href="../../releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/TheMavel/sk2-humanoid/releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
 <a href="README.de.md">Deutsch</a>
 </p>
 
 > [!IMPORTANT]
-> **Not printed yet. That is the challenge.** I designed and simulated both robots, but I have not built either of them. Every picture here is a render, and every number is calculated. Expect parts that need changes. If you print something, [please show me](../../issues/new?template=build_report.yml).
+> **Not printed yet. That is the challenge.** I designed and simulated both robots, but I have not built either of them. Every picture here is a render, and every number is calculated. Expect parts that need changes. If you print something, [please show me](https://github.com/TheMavel/sk2-humanoid/issues/new?template=build_report.yml).
 
 ## The two robots
 
@@ -80,10 +80,10 @@ The eyes hold two camera modules. The Mini skull also exists as a [desk model](s
 
 | <img src="docs/img/sk2-mini_leg.jpg" width="400" alt="Leg of SK-2 Mini, render"> | <img src="docs/img/sk2_leg.jpg" width="400" alt="Leg of SK-2, render"> |
 |---|---|
-| **Mini:** all four leg motors sit in the thigh | **SK-2:** hip pitch, knee and calf motors sit in the thigh |
+| **Mini:** the shin fits the bed in one piece | **SK-2:** thigh and shin are cut in two and pinned together |
 | 54 parts, 12 motors, 1,220 € for both legs<br>[Print project](sk2-mini/bambu/SK2-Mini_legs.3mf) · [Shopping list](sk2-mini/shopping/5_legs.csv) | 50 parts, 12 motors, 2,572 € for both legs<br>[Print project](sk2/bambu/SK2_legs.3mf) · [Shopping list](sk2/shopping/5_legs.csv) |
 
-Two crossed ropes move the whole foot. That keeps the shin light.
+In both robots, four motors sit in each thigh and two in the pelvis. Two crossed ropes move the whole foot. That keeps the shin light.
 
 ## Shopping list by body part
 
@@ -120,7 +120,7 @@ More in [docs/design.md](docs/design.md).
 | 4 | Make the whole robot stand |
 | 5 | Make it walk |
 
-**[Show what you printed](../../issues/new?template=build_report.yml)**, even if it failed. Failed prints help the most.
+**[Show what you printed](https://github.com/TheMavel/sk2-humanoid/issues/new?template=build_report.yml)**, even if it failed. Failed prints help the most.
 
 This is still open, and here you can help:
 
